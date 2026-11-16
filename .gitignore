@@ -222,6 +222,6 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Embedding caches (built by spike_repro.embed, several GB per model)
+# Embedding caches (built by spike_repro.embed, about 100 to 300 MB per model and corpus)
 caches/
 cache/

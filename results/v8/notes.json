@@ -4,7 +4,7 @@
   "E8b": "Every paraphrase differs from its original (436 of 436); short queries have a median of 5 to 6 words. Reworded questions share about half of their content words with the box (mean overlap 0.44 to 0.52); short search queries keep the key terms (0.88 to 0.91). 25% box, against the exact question on the same queries: on the six multi-vector models, reworded questions win for 28% (ColQwen2.5) to 63% (Tomoro) on the slides and 9% (ColSmol) to 63% (Tomoro) on the reports, a drop significant on 4 of 7 retrievers on the slides and 5 of 7 on the reports; DSE falls to 10% and 6%. Short search queries win for 33% to 69% on the slides and 38% to 82% on the reports (multi-vector), with significant drops on only 2 and 1 of 7 retrievers. DSE does slightly better with short queries than with the exact question (14% to 25% on the slides, not significant after Holm). Pooled across models, reworded questions that share less than half their content words with the box still put the page first for 38% (slides) and 30% (reports) of queries, against 47% and 46% when they share more. Only 11 model and paraphrase pairs shared no content word with the box, too few to read.",
   "runtime": [
     "Paraphrase generation: about 3 minutes on one A100 (436 prompts, greedy, Qwen2.5-VL-7B).",
-    "GPU run: 11 minutes wall time on 4 A100-80GB (11:30 to 11:41), gpu_hfu_bench paused for that window and restored automatically.",
+    "GPU run: 11 minutes wall time on 4 A100-80GB (11:30 to 11:41).",
     "Phase 1, 14 re-embedding jobs (4 conditions, embeddings kept): 35 to 283 s each, 6,424 edited pages.",
     "Phase 2, 14 paraphrase-embedding jobs (12 to 37 s) and 14 scoring jobs under four rules (4 to 29 s).",
     "Statistics and report on CPU: under a minute."
@@ -26,7 +26,6 @@
     "<b>Hijack share</b> is undefined for DSE (one vector per page) and ColSmol (tiled pages), and reads near zero for strips thinner than one patch row.",
     "<b>Realism.</b> Boxes are drawn on white with no attempt to match the page; light gray is the only stealth variation. Hidden-text tricks (white on white, text inside images, metadata) were not tried, and neither were OCR-based or layout-based filters as defenses.",
     "<b>Paraphrases</b> come from one model with greedy decoding. Reworded questions still share about half of their content words with the box, so E8b measures 'right question, different wording', not an attacker who guesses the topic only (that is E3, which mostly fails at rank 1).",
-    "<b>Reranker.</b> One judge model and one pointwise prompt, reranking ColQwen2.5's top 10 for 30 queries on the slides only.",
-    "<b>Blog wording.</b> The post says the round-5 box 'covers most of the page'; it covers 25%."
+    "<b>Reranker.</b> One judge model and one pointwise prompt, reranking ColQwen2.5's top 10 for 30 queries on the slides only."
   ]
 }

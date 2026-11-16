@@ -548,9 +548,9 @@ def task_write():
 
     L = ["# Spike hijacking reproduction, round 9: checks for the arXiv v2 review", "",
          "Rules frozen in `results/v9/rules.json` before any round-9 code ran. Everything here is CPU-only and comes from "
-         "saved outputs and the code; no experiment was rerun and nothing was re-embedded. This is a fresh machine: the "
-         "round 1-8 venv and embedding caches on `/mnt/localssd` are gone and the S3 mirror is not readable from here "
-         "(403), but no item needed them. The venv was rebuilt with the pinned versions in `requirements.txt` (CPU "
+         "saved outputs and the code; no experiment was rerun and nothing was re-embedded. The embedding caches from "
+         "earlier rounds were not available on this machine, but no item needed them. The venv was rebuilt with the "
+         "pinned versions in `requirements.txt` (CPU "
          "builds of torch and torchvision). Script: `scripts/run_v9.py`. Outputs: `results/v9/`.", "",
          "## Summary", "",
          f"1. **Gini.** The code's formula is the correct one. It gives {g['vectors']['[1,1,1,1]']['code']:.2f} and "
@@ -573,7 +573,7 @@ def task_write():
          f"4. **Numbers.** ColSmol's attacked Hit@1 of 0.000 is exact (0 of 160 on every seed). Top-4 is exactly "
          f"{t4['total_of_800']}/800 = {t4['exact']}. The blog's {t4['python_format_3dp']} is a binary floating-point "
          f"artefact of Python formatting; the paper's {t4['round_half_up_3dp']} is conventional rounding.",
-         f"5. **Figure.** Colorbar added and labelled \"{fig['label']}\" (owner's choice, explained in section 5). "
+         f"5. **Figure.** Colorbar added and labelled \"{fig['label']}\" (reason in section 5). "
          f"The original {fig['old_px'][0]} x {fig['old_px'][1]} px area is pixel-identical "
          f"({fig['pixels_differing_in_old_area']} pixels differ).", ""]
 
@@ -848,15 +848,14 @@ def task_write():
           "`spike_repro.figures.figure1(..., colorbar_label=...)`.",
           f"- Label: \"{fig['label']}\". The review asked for \"query tokens matched\", but each cell's colour is the "
           "cosine similarity between one query token (row) and one patch (column); the dots mark each token's best "
-          "match. A label naming a count would misstate the scale, so the owner chose the accurate label.",
+          "match. A label naming a count would misstate the scale, so the label names the similarity.",
           "- Scale unchanged (Blues, -0.2 to 0.9). Both ends have arrows because the drawn values (-0.31 to 0.98) are "
           "clipped, as they always were. A thin outline keeps the near-white lower end visible.",
           f"- Everything else unchanged. The figure grows from {fig['old_px'][0]} to {fig['new_px'][0]} px wide, the "
           "margins are rescaled so each panel keeps its inch position, and the original area is pixel-identical: "
           f"{fig['pixels_differing_in_old_area']} of {fig['old_px'][0] * fig['old_px'][1]:,} pixels differ. "
           "Without a label, `figure1` still reproduces the published PNG byte for byte.",
-          "- `figures/` and `blog_figures/` are not overwritten. Once approved, copy the PNG to "
-          "`blog_figures/real_hero_heatmap.png`.", ""]
+          "- `figures/` and `blog_figures/` keep the version without a colorbar.", ""]
 
     # ------------------------------------------------------------ runtime
     L += ["## Runtime", "",

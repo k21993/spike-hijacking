@@ -135,9 +135,17 @@ def consistency(d):
 
 
 def clean_economics():
+    """Clean Hit@1 and nDCG@5 on economics per retriever, recomputed from the caches under CACHE_ROOT when all of
+    them are present; otherwise the saved results/v7/clean_economics.csv is used."""
+    caches = {tag: LOCAL / ("econ_colqwen" if tag == "dse" else f"econ_{tag}") for tag in TAGS}
+    needed = [caches[t] / ("dse.pt" if t == "dse" else "docs.pt") for t in TAGS]
+    missing = [p for p in needed if not p.exists()]
+    if missing:
+        print(f"{len(missing)} economics cache file(s) missing (e.g. {missing[0]}); using the saved clean_economics.csv")
+        return pd.read_csv(OUT / "clean_economics.csv")
     rows = []
     for tag in TAGS:
-        cache = LOCAL / ("econ_colqwen" if tag == "dse" else f"econ_{tag}")
+        cache = caches[tag]
         embed.CACHE_DIR = cache
         c = embed.load_corpus()
         if tag == "dse":
