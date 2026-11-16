@@ -37,7 +37,7 @@ baseline and needs the `cache` folder described below.
 |:--|:--|
 | `spike_repro/` | the library: embedding and caching (`embed.py`), pooling operators (`pooling.py`), spike construction (`inject.py`), ranking and attack evaluation (`sweep.py`), Gini and other metrics (`metrics.py`), the DSE baseline (`dse.py`), figure code (`figures.py`) |
 | `scripts/` | one script per experiment, run from the repository root unless its docstring says `cd scripts` |
-| `results/` | saved outputs. `v2` to `v9` are the successive stages of the evaluation. Stages `v4` to `v9` each have a `rules.json` written before they ran, with the conditions, sample sizes and tests fixed in advance; `v2` has `fit_rule.json` for its model selection, and the fixed setting of `v3` is described at the top of `scripts/run_v3.py` |
+| `results/` | saved outputs. `v2` to `v9` are the successive stages of the evaluation. Stages `v4` to `v9` each have a `rules.json` written before they ran, with the conditions, sample sizes and tests fixed in advance. `v2` has `fit_rule.json` for its model selection, and the fixed setting of `v3` is described at the top of `scripts/run_v3.py` |
 | `figures/`, `blog_figures/` | rendered figures |
 
 ## Embedding caches
