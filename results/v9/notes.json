@@ -1,0 +1,3 @@
+{
+  "runtime": "Compute: about 1.5 min of CPU in total. The statistics, Gini, tie and number checks take under 10 s; loading the seven processors and counting visual tokens takes about 62 s. Wall clock for the round, 12:15 to 12:49 on 2026-11-14 (about 35 min), was mostly reading code and setting up the fresh machine: rebuilding the pinned CPU venv about 5 min (including replacing a CUDA torchvision wheel that a dependency pulled in), dataset parquets (77 MB) and processor files under 1 min."
+}

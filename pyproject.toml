@@ -1,0 +1,12 @@
+[project]
+name = "spike-repro"
+version = "0.1.0"
+description = "Reproduction of Spike Hijacking in Late-Interaction Retrieval on ColQwen2.5 and ViDoRe"
+requires-python = ">=3.11"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["spike_repro"]

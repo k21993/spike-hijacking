@@ -1,0 +1,2 @@
+model,corpus,op,hit1,queries
+dse,biomedical,maxsim,0.6125,160

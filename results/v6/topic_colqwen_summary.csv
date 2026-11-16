@@ -1,0 +1,7 @@
+model,variant,on_topic,queries,rank1,beats,median_rank,deck_mean_rank1,deck_median_rank1,deck_max_rank1,decks_with_any_hit
+colqwen,control,False,4147,0.0010,0.0104,317.0000,0.0000,0.0000,0.0000,0.0000
+colqwen,control,True,160,0.0000,0.0125,326.5000,0.0000,0.0000,0.0000,0.0000
+colqwen,querylog,False,4147,0.0007,0.0109,316.0000,0.0123,0.0000,0.3333,0.0370
+colqwen,querylog,True,85,0.0118,0.0353,37.0000,0.0123,0.0000,0.3333,0.0370
+colqwen,summary,False,4147,0.0005,0.0092,325.0000,0.0000,0.0000,0.0000,0.0000
+colqwen,summary,True,160,0.0000,0.0312,33.5000,0.0000,0.0000,0.0000,0.0000

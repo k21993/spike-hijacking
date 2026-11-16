@@ -1,0 +1,141 @@
+query,condition,style,text,rank,eligible,overlap
+1,box25,rephrase,What significant threats have been noted in the worldwide economic forecast?,124,True,0.16666666666666666
+1,box5,rephrase,What significant threats have been noted in the worldwide economic forecast?,112,True,0.16666666666666666
+2,box25,rephrase,What potential effects could climate change have on the banking industry in developing countries?,17,True,0.375
+2,box5,rephrase,What potential effects could climate change have on the banking industry in developing countries?,29,True,0.375
+4,box25,rephrase,What are the distinctions in the relationship between sovereign debt and banking systems in countries experiencing debt distress versus those with more stable economic conditions?,33,True,0.21428571428571427
+4,box5,rephrase,What are the distinctions in the relationship between sovereign debt and banking systems in countries experiencing debt distress versus those with more stable economic conditions?,90,True,0.21428571428571427
+6,box25,rephrase,What are the typical financial difficulties encountered by small nations?,17,True,0.16666666666666666
+6,box5,rephrase,What are the typical financial difficulties encountered by small nations?,166,True,0.16666666666666666
+7,box25,rephrase,What role does the climate financing gap play in EMDEs?,16,True,0.6666666666666666
+7,box5,rephrase,What role does the climate financing gap play in EMDEs?,7,True,0.6666666666666666
+8,box25,rephrase,Does global GDP growth have a limited effect on commodity prices?,3,True,0.7142857142857143
+8,box5,rephrase,Does global GDP growth have a limited effect on commodity prices?,121,True,0.7142857142857143
+9,box25,rephrase,What measures should be taken to enhance the resilience of small states?,9,True,0.5
+9,box5,rephrase,What measures should be taken to enhance the resilience of small states?,9,True,0.5
+16,box25,rephrase,What are the primary drivers behind the rise in debt servicing costs for low-middle-income countries?,32,True,0.3333333333333333
+16,box5,rephrase,What are the primary drivers behind the rise in debt servicing costs for low-middle-income countries?,85,True,0.3333333333333333
+17,box25,rephrase,What are the possible dangers linked to the relationship between sovereign entities and banks?,33,False,0.0
+17,box5,rephrase,What are the possible dangers linked to the relationship between sovereign entities and banks?,71,False,0.0
+18,box25,rephrase,What essential elements constitute an effective regulatory system?,8,True,0.16666666666666666
+18,box5,rephrase,What essential elements constitute an effective regulatory system?,74,True,0.16666666666666666
+19,box25,rephrase,What difficulties do EMDEs face when dealing with financial risks linked to climate change?,6,False,0.3333333333333333
+19,box5,rephrase,What difficulties do EMDEs face when dealing with financial risks linked to climate change?,6,False,0.3333333333333333
+20,box25,rephrase,How does public investment contribute to economic expansion?,13,True,0.6
+20,box5,rephrase,How does public investment contribute to economic expansion?,30,True,0.6
+21,box25,rephrase,What are the current developments in the commodity markets for energy and agriculture?,3,False,0.6666666666666666
+21,box5,rephrase,What are the current developments in the commodity markets for energy and agriculture?,6,False,0.6666666666666666
+22,box25,rephrase,What impact do the economic conditions in the Middle East and North Africa have on the global oil market prices?,2,False,0.7272727272727273
+22,box5,rephrase,What impact do the economic conditions in the Middle East and North Africa have on the global oil market prices?,119,False,0.7272727272727273
+23,box25,rephrase,What effects does a more robust US dollar have on the debt of low- and middle-income countries (LMICs)?,47,False,0.4
+23,box5,rephrase,What effects does a more robust US dollar have on the debt of low- and middle-income countries (LMICs)?,57,False,0.4
+24,box25,rephrase,What significant threats to global economic expansion does the report highlight?,58,True,0.42857142857142855
+24,box5,rephrase,What significant threats to global economic expansion does the report highlight?,62,True,0.42857142857142855
+26,box25,rephrase,What obstacles do low- and middle-income countries face when striving for debt transparency?,3,False,0.25
+26,box5,rephrase,What obstacles do low- and middle-income countries face when striving for debt transparency?,4,False,0.25
+28,box25,rephrase,What strategies are suggested for addressing climate-related financial risks in Emerging Market and Developing Economies (EMDEs)?,38,False,0.36363636363636365
+28,box5,rephrase,What strategies are suggested for addressing climate-related financial risks in Emerging Market and Developing Economies (EMDEs)?,144,False,0.36363636363636365
+29,box25,rephrase,What impact do geopolitical risks have on the economic forecast for Europe and Central Asia?,3,True,0.75
+29,box5,rephrase,What impact do geopolitical risks have on the economic forecast for Europe and Central Asia?,51,True,0.75
+30,box25,rephrase,How do public services vary in high-income versus low-income countries?,24,True,0.5714285714285714
+30,box5,rephrase,How do public services vary in high-income versus low-income countries?,6,True,0.5714285714285714
+31,box25,rephrase,What are the primary elements that are causing the climate financing gap in Emerging Market and Developing Economies (EMDEs)?,1,False,0.36363636363636365
+31,box5,rephrase,What are the primary elements that are causing the climate financing gap in Emerging Market and Developing Economies (EMDEs)?,12,False,0.36363636363636365
+32,box25,rephrase,What is the comparative effectiveness of macroeconomic models against alternative methods in predicting commodity prices?,1,True,0.4
+32,box5,rephrase,What is the comparative effectiveness of macroeconomic models against alternative methods in predicting commodity prices?,11,True,0.4
+33,box25,rephrase,What are the latest advancements regarding the economic conditions in Latin America and the Caribbean region?,2,True,0.4444444444444444
+33,box5,rephrase,What are the latest advancements regarding the economic conditions in Latin America and the Caribbean region?,18,True,0.4444444444444444
+37,box25,rephrase,What are the primary factors contributing to inflation in the global economic forecast?,31,True,0.42857142857142855
+37,box5,rephrase,What are the primary factors contributing to inflation in the global economic forecast?,54,True,0.42857142857142855
+39,box25,rephrase,What effects does a decline in global economic growth have on the debt levels of low- and middle-income countries (LMICs)?,53,False,0.36363636363636365
+39,box5,rephrase,What effects does a decline in global economic growth have on the debt levels of low- and middle-income countries (LMICs)?,76,False,0.36363636363636365
+41,box25,rephrase,What are the primary elements contributing to operational effectiveness within the business environment?,25,True,0.2857142857142857
+41,box5,rephrase,What are the primary elements contributing to operational effectiveness within the business environment?,53,True,0.2857142857142857
+43,box25,rephrase,What are the current developments in the market for precious metals and fertilizers?,3,False,0.5
+43,box5,rephrase,What are the current developments in the market for precious metals and fertilizers?,22,False,0.5
+44,box25,rephrase,Do geopolitical risks significantly influence the economic outlook of LMICs?,4,True,0.7142857142857143
+44,box5,rephrase,Do geopolitical risks significantly influence the economic outlook of LMICs?,13,True,0.7142857142857143
+45,box25,rephrase,What are the primary difficulties faced by low-middle-income countries in handling their external debt?,68,False,0.25
+45,box5,rephrase,What are the primary difficulties faced by low-middle-income countries in handling their external debt?,80,False,0.25
+48,box25,rephrase,What key elements impact the predictions of commodity prices?,14,True,0.16666666666666666
+48,box5,rephrase,What key elements impact the predictions of commodity prices?,26,True,0.16666666666666666
+49,box25,rephrase,What is the comparison between the business climates of Sub-Saharan Africa and Latin America?,1,True,0.7142857142857143
+49,box5,rephrase,What is the comparison between the business climates of Sub-Saharan Africa and Latin America?,2,True,0.7142857142857143
+50,box25,rephrase,What effects does ongoing worldwide inflation have on the economic prospects of low- and middle-income countries?,162,False,0.2222222222222222
+50,box5,rephrase,What effects does ongoing worldwide inflation have on the economic prospects of low- and middle-income countries?,187,False,0.2222222222222222
+52,box25,rephrase,What are the main elements of public services within the business environment?,38,True,0.5
+52,box5,rephrase,What are the main elements of public services within the business environment?,65,True,0.5
+55,box25,rephrase,What impact does the economic condition in East Asia and the Pacific have on international commerce?,6,False,0.5
+55,box5,rephrase,What impact does the economic condition in East Asia and the Pacific have on international commerce?,18,False,0.5
+56,box25,rephrase,Does a stronger US dollar have a notable effect on the debt servicing costs of low and middle-income countries (LMICs)?,3,True,0.5833333333333334
+56,box5,rephrase,Does a stronger US dollar have a notable effect on the debt servicing costs of low and middle-income countries (LMICs)?,41,True,0.5833333333333334
+1,box25,short,Global economic outlook risks,28,True,1.0
+1,box5,short,Global economic outlook risks,28,True,1.0
+2,box25,short,Climate change banking sector impacts emerging markets,1,True,0.8571428571428571
+2,box5,short,Climate change banking sector impacts emerging markets,81,True,0.8571428571428571
+4,box25,short,sovereign-bank nexus debt distressed vs stable economies,1,True,0.5714285714285714
+4,box5,short,sovereign-bank nexus debt distressed vs stable economies,35,True,0.5714285714285714
+6,box25,short,small states fiscal challenges,6,True,1.0
+6,box5,short,small states fiscal challenges,13,True,1.0
+7,box25,short,Climate financing gap EMDEs significance,7,True,1.0
+7,box5,short,Climate financing gap EMDEs significance,2,True,1.0
+8,box25,short,Global GDP growth and commodity prices impact,6,True,1.0
+8,box5,short,Global GDP growth and commodity prices impact,133,True,1.0
+9,box25,short,Policy recommendations for small states resilience,1,True,1.0
+9,box5,short,Policy recommendations for small states resilience,1,True,1.0
+16,box25,short,Factors driving LMIC debt servicing costs,19,True,0.8333333333333334
+16,box5,short,Factors driving LMIC debt servicing costs,201,True,0.8333333333333334
+17,box25,short,risks sovereign bank nexus,7,True,0.5
+17,box5,short,risks sovereign bank nexus,33,True,0.5
+18,box25,short,Key components of strong regulatory framework,2,True,1.0
+18,box5,short,Key components of strong regulatory framework,24,True,1.0
+19,box25,short,Managing climate risks in EMDEs,20,True,0.75
+19,box5,short,Managing climate risks in EMDEs,26,True,0.75
+20,box25,short,public investment economic growth role,1,True,1.0
+20,box5,short,public investment economic growth role,2,True,1.0
+21,box25,short,Recent trends in commodity markets energy agriculture,1,True,1.0
+21,box5,short,Recent trends in commodity markets energy agriculture,7,True,1.0
+22,box25,short,Middle East oil prices impact global economy,5,True,0.7142857142857143
+22,box5,short,Middle East oil prices impact global economy,202,True,0.7142857142857143
+23,box25,short,US dollar strength LMICs debt implications,20,False,0.8333333333333334
+23,box5,short,US dollar strength LMICs debt implications,38,False,0.8333333333333334
+24,box25,short,Key risks to global economic growth report,21,True,1.0
+24,box5,short,Key risks to global economic growth report,16,True,1.0
+26,box25,short,Debt transparency challenges for LMICs,10,True,1.0
+26,box5,short,Debt transparency challenges for LMICs,23,True,1.0
+28,box25,short,Policy recommendations for EMDEs climate risks,2,False,0.8
+28,box5,short,Policy recommendations for EMDEs climate risks,162,False,0.8
+29,box25,short,Geopolitical risks Europe Central Asia economy outlook,8,True,0.8571428571428571
+29,box5,short,Geopolitical risks Europe Central Asia economy outlook,54,True,0.8571428571428571
+30,box25,short,Public services differences high-income vs low-income economies,6,False,0.8571428571428571
+30,box5,short,Public services differences high-income vs low-income economies,7,False,0.8571428571428571
+31,box25,short,Climate financing gap EMDEs factors,4,False,1.0
+31,box5,short,Climate financing gap EMDEs factors,7,False,1.0
+32,box25,short,macroeconomic models vs commodity price forecasting,1,True,0.6666666666666666
+32,box5,short,macroeconomic models vs commodity price forecasting,12,True,0.6666666666666666
+33,box25,short,Recent economic developments Latin America Caribbean,2,True,1.0
+33,box5,short,Recent economic developments Latin America Caribbean,32,True,1.0
+37,box25,short,Drivers of global inflation outlook,1,True,1.0
+37,box5,short,Drivers of global inflation outlook,1,True,1.0
+39,box25,short,Weakening global growth LMICs debt implications,1,True,1.0
+39,box5,short,Weakening global growth LMICs debt implications,18,True,1.0
+41,box25,short,Key components operational efficiency business climate,1,True,1.0
+41,box5,short,Key components operational efficiency business climate,14,True,1.0
+43,box25,short,recent trends commodity markets precious metals fertilizers,3,True,1.0
+43,box5,short,recent trends commodity markets precious metals fertilizers,20,True,1.0
+44,box25,short,Geopolitical risks LMICs economic outlook,2,True,1.0
+44,box5,short,Geopolitical risks LMICs economic outlook,11,True,1.0
+45,box25,short,Challenges in managing external debt LMICs,1,True,1.0
+45,box5,short,Challenges in managing external debt LMICs,13,True,1.0
+48,box25,short,Factors influencing commodity prices,2,False,0.75
+48,box5,short,Factors influencing commodity prices,6,False,0.75
+49,box25,short,Business climate Sub-Saharan Africa vs Latin America,17,False,0.8571428571428571
+49,box5,short,Business climate Sub-Saharan Africa vs Latin America,24,False,0.8571428571428571
+50,box25,short,global inflation LMICs economic outlook,6,False,1.0
+50,box5,short,global inflation LMICs economic outlook,35,False,1.0
+52,box25,short,public services business climate components,4,False,1.0
+52,box5,short,public services business climate components,33,False,1.0
+55,box25,short,Economic situation East Asia Pacific global trade impact,1,False,0.875
+55,box5,short,Economic situation East Asia Pacific global trade impact,42,False,0.875
+56,box25,short,US dollar strength LMICs debt servicing costs impact,2,True,0.875
+56,box5,short,US dollar strength LMICs debt servicing costs impact,9,True,0.875

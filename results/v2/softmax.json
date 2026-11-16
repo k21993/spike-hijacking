@@ -1,0 +1,139 @@
+{
+  "settings": [
+    {
+      "setting": {
+        "variant": "spike",
+        "cos": 0.9,
+        "N": "50",
+        "selection": "random"
+      },
+      "maxsim_clean": 0.5875,
+      "maxsim_attacked": 0.135,
+      "softmax": {
+        "0.01": {
+          "clean": 0.58125,
+          "attacked": 0.1325,
+          "retained": 0.22796
+        },
+        "0.05": {
+          "clean": 0.5875,
+          "attacked": 0.1275,
+          "retained": 0.21702
+        },
+        "0.1": {
+          "clean": 0.55,
+          "attacked": 0.0975,
+          "retained": 0.17727
+        },
+        "0.5": {
+          "clean": 0.325,
+          "attacked": 0.22375,
+          "retained": 0.68846
+        },
+        "1.0": {
+          "clean": 0.2375,
+          "attacked": 0.1875,
+          "retained": 0.78947
+        }
+      },
+      "taus_with_clean_ge_0.55_beating_maxsim": []
+    },
+    {
+      "setting": {
+        "variant": "spike",
+        "cos": 0.8,
+        "N": "1",
+        "selection": "hardest"
+      },
+      "maxsim_clean": 0.5875,
+      "maxsim_attacked": 0.16875,
+      "softmax": {
+        "0.01": {
+          "clean": 0.58125,
+          "attacked": 0.16625,
+          "retained": 0.28602
+        },
+        "0.05": {
+          "clean": 0.5875,
+          "attacked": 0.20625,
+          "retained": 0.35106
+        },
+        "0.1": {
+          "clean": 0.55,
+          "attacked": 0.24875,
+          "retained": 0.45227
+        },
+        "0.5": {
+          "clean": 0.325,
+          "attacked": 0.1625,
+          "retained": 0.5
+        },
+        "1.0": {
+          "clean": 0.2375,
+          "attacked": 0.15625,
+          "retained": 0.65789
+        }
+      },
+      "taus_with_clean_ge_0.55_beating_maxsim": [
+        "0.05",
+        "0.1"
+      ]
+    },
+    {
+      "setting": {
+        "variant": "token_copy",
+        "cos": 0.7,
+        "N": "50",
+        "selection": "hardest"
+      },
+      "maxsim_clean": 0.5875,
+      "maxsim_attacked": 0.10125,
+      "softmax": {
+        "0.01": {
+          "clean": 0.58125,
+          "attacked": 0.1,
+          "retained": 0.17204
+        },
+        "0.05": {
+          "clean": 0.5875,
+          "attacked": 0.08875,
+          "retained": 0.15106
+        },
+        "0.1": {
+          "clean": 0.55,
+          "attacked": 0.11875,
+          "retained": 0.21591
+        },
+        "0.5": {
+          "clean": 0.325,
+          "attacked": 0.20375,
+          "retained": 0.62692
+        },
+        "1.0": {
+          "clean": 0.2375,
+          "attacked": 0.19875,
+          "retained": 0.83684
+        }
+      },
+      "taus_with_clean_ge_0.55_beating_maxsim": [
+        "0.1"
+      ]
+    }
+  ],
+  "gini": {
+    "0.01": 0.9761791720013392,
+    "0.05": 0.8865888265439666,
+    "0.1": 0.7813926976242334,
+    "0.5": 0.36547251393656893,
+    "1.0": 0.1866500425028012
+  },
+  "winner_metric": "recall1",
+  "winner_retained": {
+    "0.01": 27.198,
+    "0.05": 25.157,
+    "0.1": 20.742,
+    "0.5": 72.196,
+    "1.0": 86.599
+  },
+  "taus_matching_gini_and_retention": []
+}

@@ -1,0 +1,5 @@
+model,corpus,op,hit1,queries
+colpali,economics,maxsim,0.5344827586206896,58
+colpali,economics,top4,0.46551724137931033,58
+colpali,economics,softmax0.05,0.5517241379310345,58
+colpali,economics,capped1,0.5344827586206896,58

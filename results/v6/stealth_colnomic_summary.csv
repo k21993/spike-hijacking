@@ -1,0 +1,5 @@
+model,condition,words,rank1,beats,median_rank,median_before,hijack,hijack_before,eligible,sampled
+colnomic,box25,query,0.5667,0.5667,1.0000,271.5000,0.6491,0.2363,95,30
+colnomic,box25,control,0.0000,0.0000,266.5000,271.5000,0.1472,0.2363,95,30
+colnomic,box5,query,0.2667,0.2667,2.5000,271.5000,0.5994,0.0520,95,30
+colnomic,box5,control,0.0000,0.0000,273.5000,271.5000,0.0742,0.0520,95,30

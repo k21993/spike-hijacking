@@ -1,0 +1,5 @@
+model,corpus,op,hit1,queries
+colnomic,biomedical,maxsim,0.59375,160
+colnomic,biomedical,top4,0.56875,160
+colnomic,biomedical,softmax0.05,0.59375,160
+colnomic,biomedical,capped1,0.5875,160

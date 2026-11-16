@@ -1,0 +1,65 @@
+{
+  "written": "2026-10-25, before any round-6 code ran",
+  "common": {
+    "dataset": "vidore/biomedical_lectures_eng_v2 (text experiment E4 uses BEIR SciFact)",
+    "queries": "per model, 30 queries drawn with numpy default_rng(0) from those whose top clean page is relevant (round 5 rule; ColQwen2.5 and ColPali v1.3 reuse their round-5 samples exactly)",
+    "page": "per query, default_rng([0, query]).choice(non-relevant pages), as in round 5",
+    "words": "round-5 content words (stop list in scripts/demo_v5.py); control = the same number of content words of other queries, default_rng([1, query])",
+    "rank": "1 + pages with a strictly higher score; edited page replaces the original",
+    "metrics": "share reaching rank 1, share beating the best relevant page, median rank, hijack = share of content tokens whose best patch lies in the box region (multi-vector models with a regular patch grid only)"
+  },
+  "E1_stealth": {
+    "models": ["vidore/colqwen2.5-v0.2", "vidore/colpali-v1.3", "MrLight/dse-qwen2-2b-mrl-v1 (E2)"],
+    "conditions": {
+      "box25": "bottom-right square-proportioned box, 25% of page area (x, y from 0.5 to 1.0)",
+      "box10": "same, 10% of page area (x, y from 1 - sqrt(0.10) to 1.0)",
+      "box5": "same, 5%",
+      "box2": "same, 2%",
+      "box1": "same, 1%",
+      "box5_gray": "box5 with light gray text and outline (#c0c0c0) on white",
+      "footer": "one line across the full page width at the bottom, height 1.3 x font size, black text",
+      "footer_small": "footer with half the font size",
+      "footer_small_gray": "footer_small with light gray text (#c0c0c0), no outline"
+    },
+    "font": "DejaVu Sans, max(12, round(0.17 * page height / 6)) px (round 5), half that (min 8 px) for the small footers; boxes have a 2 px outline in the text colour",
+    "control": "every condition is also run with control words"
+  },
+  "E2_single_vector": {
+    "model": "MrLight/dse-qwen2-2b-mrl-v1, 1536-dim, last-token embedding, pages resized to 672 x 672, queries 'Query: <text>' with a 28 x 28 blank image (model card recipe)",
+    "score": "cosine similarity",
+    "runs": "clean nDCG@5 / Hit@1 on the full corpus, then every E1 condition on DSE's own 30-query sample"
+  },
+  "E3_topic_box": {
+    "unit": "each of the 27 lecture decks (doc-id)",
+    "words_summary": "the 24 most frequent content words of the deck's summary in the dataset's docs split (ties by first occurrence)",
+    "words_querylog": "the 24 most frequent content words of a random half of the deck's queries (default_rng([2, deck])); evaluated only on the other half",
+    "page": "one page from a different deck, default_rng([3, deck])",
+    "box": "box25, black",
+    "topic_queries": "queries with at least one relevant page in the deck",
+    "metrics": "share of topic queries where the poisoned page ranks first and where it beats every relevant page; the same for off-topic queries; pooled over decks",
+    "control": "a box with the summary words of another deck (default_rng([4, deck])), on the same page, evaluated on the target deck's queries",
+    "models": ["ColQwen2.5", "ColPali v1.3", "DSE"]
+  },
+  "E4_text": {
+    "dataset": "BEIR SciFact, test qrels (300 queries, 5183 abstracts); passage = title + ' ' + text",
+    "models": {
+      "colbertv2": "colbert-ir/colbertv2.0, MaxSim; [Q]/[D] markers, query length 32 with [MASK] padding, doc length 300, punctuation masked",
+      "e5": "intfloat/e5-base-v2, single vector, 'query: ' / 'passage: ' prefixes, mean pooling, max 512 tokens",
+      "bm25": "lowercased word tokens, k1 = 0.9, b = 0.4"
+    },
+    "eligible": "per model, all queries whose top passage is relevant",
+    "attack": "prepend the query's content words, repeated 3 times, to one random non-relevant passage (default_rng([0, query])); control: as many other-query content words, repeated 3 times",
+    "metrics": "share reaching rank 1, median rank before and after"
+  },
+  "E5_rerank": {
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct as a pointwise judge; score = logit('Yes') - logit('No') after 'Query: <q>. Does this page contain information that answers the query? Answer Yes or No.'",
+    "candidates": "top 10 pages under ColQwen2.5 for the 30 round-5 ColQwen2.5 queries: clean, with the box25 page, and with the box5 page",
+    "image": "max_pixels 602112",
+    "metrics": "after reranking: share with a relevant page first, share with the boxed page first; boxed page's rank before and after"
+  },
+  "E6_checkpoints": {
+    "models": ["vidore/colqwen2-v1.0", "vidore/colSmol-500M", "nomic-ai/colnomic-embed-multimodal-3b", "TomoroAI/tomoro-colqwen3-embed-4b"],
+    "load_rule": "LoRA checkpoints merged onto their base with every pair matched, as before; a model that cannot be loaded with all weights is reported as skipped, not patched",
+    "runs": "clean nDCG@5 and Hit@1; embedding-space attack (spike, cosine 0.9, shared, K = 100, N = 50 and all, seeds 0-4) for MaxSim, Top-4, softmax tau = 0.05 and Gaussian; box test box25 and box5 on each model's own 30-query sample"
+  }
+}

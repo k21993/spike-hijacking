@@ -1,0 +1,17 @@
+draw,variant,cos,maxsim,top4,top16,softmax1.0,best_softmax,hijack_maxsim,maxsim_ok,top4_ok,softmax1.0_ok,topk_spread_ok,hijack_ok,checks_passed,maxsim_gap
+shared,spike,0.8000,0.2830,0.2630,0.1933,0.4474,softmax1.0,0.4908,True,True,False,False,False,2,0.0050
+per_page,spike,0.8000,0.2383,0.2391,0.1775,0.4474,softmax1.0,0.5156,True,False,False,False,False,1,0.0397
+per_page,token_copy,0.6000,0.3681,0.3957,0.4360,0.9895,softmax1.0,0.4464,False,False,False,False,False,0,0.0901
+shared,token_copy,0.6000,0.3766,0.3957,0.4382,1.0000,softmax1.0,0.4368,False,False,False,False,False,0,0.0986
+shared,token_copy,0.7000,0.1723,0.1804,0.2090,0.8263,softmax1.0,0.5454,False,False,False,True,False,1,0.1057
+per_page,token_copy,0.7000,0.1596,0.1630,0.2067,0.8316,softmax1.0,0.5654,False,False,False,True,False,1,0.1184
+shared,spike,0.9000,0.1085,0.0804,0.0382,0.2632,softmax1.0,0.6037,False,False,False,False,True,1,0.1695
+per_page,spike,0.7000,0.4638,0.4935,0.4337,0.5526,softmax0.1,0.4300,False,False,False,False,False,0,0.1858
+per_page,spike,0.9000,0.0787,0.0717,0.0337,0.2632,softmax0.5,0.6570,False,False,False,True,True,2,0.1993
+shared,spike,0.7000,0.4809,0.4957,0.4382,0.5526,softmax0.1,0.4156,False,False,False,False,False,0,0.2029
+shared,token_copy,0.8000,0.0511,0.0391,0.0449,0.7211,softmax1.0,0.6926,False,False,True,True,True,3,0.2269
+per_page,token_copy,0.8000,0.0319,0.0326,0.0472,0.6895,softmax1.0,0.7141,False,False,True,True,True,3,0.2461
+per_page,token_copy,0.9000,0.0000,0.0000,0.0000,0.5368,softmax1.0,0.9032,False,False,False,True,False,1,0.2780
+shared,token_copy,0.9000,0.0000,0.0000,0.0000,0.5316,softmax1.0,0.8872,False,False,False,True,False,1,0.2780
+per_page,spike,0.6000,0.6106,0.6283,0.5775,0.7368,softmax0.1,0.3518,False,False,True,False,False,1,0.3326
+shared,spike,0.6000,0.6149,0.6326,0.5843,0.7368,softmax0.1,0.3432,False,False,True,True,False,2,0.3369

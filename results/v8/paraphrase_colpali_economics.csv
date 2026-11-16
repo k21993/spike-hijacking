@@ -1,0 +1,125 @@
+query,condition,style,text,rank,eligible,overlap
+1,box25,rephrase,What significant threats have been noted in the worldwide economic forecast?,28,True,0.16666666666666666
+1,box5,rephrase,What significant threats have been noted in the worldwide economic forecast?,37,True,0.16666666666666666
+2,box25,rephrase,What potential effects could climate change have on the banking industry in developing countries?,9,True,0.375
+2,box5,rephrase,What potential effects could climate change have on the banking industry in developing countries?,17,True,0.375
+4,box25,rephrase,What are the distinctions in the relationship between sovereign debt and banking systems in countries experiencing debt distress versus those with more stable economic conditions?,14,False,0.21428571428571427
+4,box5,rephrase,What are the distinctions in the relationship between sovereign debt and banking systems in countries experiencing debt distress versus those with more stable economic conditions?,119,False,0.21428571428571427
+6,box25,rephrase,What are the typical financial difficulties encountered by small nations?,4,True,0.16666666666666666
+6,box5,rephrase,What are the typical financial difficulties encountered by small nations?,247,True,0.16666666666666666
+7,box25,rephrase,What role does the climate financing gap play in EMDEs?,4,True,0.6666666666666666
+7,box5,rephrase,What role does the climate financing gap play in EMDEs?,2,True,0.6666666666666666
+8,box25,rephrase,Does global GDP growth have a limited effect on commodity prices?,2,True,0.7142857142857143
+8,box5,rephrase,Does global GDP growth have a limited effect on commodity prices?,129,True,0.7142857142857143
+12,box25,rephrase,What are the latest advancements regarding the economic conditions in East Asia and the Pacific region?,2,True,0.4444444444444444
+12,box5,rephrase,What are the latest advancements regarding the economic conditions in East Asia and the Pacific region?,6,True,0.4444444444444444
+13,box25,rephrase,How do the economic prospects of Latin America and the Caribbean compare to those of Sub-Saharan Africa?,1,False,0.75
+13,box5,rephrase,How do the economic prospects of Latin America and the Caribbean compare to those of Sub-Saharan Africa?,32,False,0.75
+15,box25,rephrase,What is the economic forecast for Europe and Central Asia compared to the Middle East and North Africa?,2,True,0.8
+15,box5,rephrase,What is the economic forecast for Europe and Central Asia compared to the Middle East and North Africa?,29,True,0.8
+16,box25,rephrase,What are the primary drivers behind the rise in debt servicing costs for low-middle-income countries?,16,True,0.3333333333333333
+16,box5,rephrase,What are the primary drivers behind the rise in debt servicing costs for low-middle-income countries?,166,True,0.3333333333333333
+17,box25,rephrase,What are the possible dangers linked to the relationship between sovereign entities and banks?,6,True,0.0
+17,box5,rephrase,What are the possible dangers linked to the relationship between sovereign entities and banks?,79,True,0.0
+19,box25,rephrase,What difficulties do EMDEs face when dealing with financial risks linked to climate change?,5,True,0.3333333333333333
+19,box5,rephrase,What difficulties do EMDEs face when dealing with financial risks linked to climate change?,31,True,0.3333333333333333
+20,box25,rephrase,How does public investment contribute to economic expansion?,2,True,0.6
+20,box5,rephrase,How does public investment contribute to economic expansion?,4,True,0.6
+22,box25,rephrase,What impact do the economic conditions in the Middle East and North Africa have on the global oil market prices?,1,True,0.7272727272727273
+22,box5,rephrase,What impact do the economic conditions in the Middle East and North Africa have on the global oil market prices?,95,True,0.7272727272727273
+23,box25,rephrase,What effects does a more robust US dollar have on the debt of low- and middle-income countries (LMICs)?,50,True,0.4
+23,box5,rephrase,What effects does a more robust US dollar have on the debt of low- and middle-income countries (LMICs)?,139,True,0.4
+24,box25,rephrase,What significant threats to global economic expansion does the report highlight?,19,True,0.42857142857142855
+24,box5,rephrase,What significant threats to global economic expansion does the report highlight?,94,True,0.42857142857142855
+25,box25,rephrase,Do private creditors hold a significant share in the external debt of low-middle-income countries (LMICs)?,15,True,0.5
+25,box5,rephrase,Do private creditors hold a significant share in the external debt of low-middle-income countries (LMICs)?,68,True,0.5
+26,box25,rephrase,What obstacles do low- and middle-income countries face when striving for debt transparency?,6,True,0.25
+26,box5,rephrase,What obstacles do low- and middle-income countries face when striving for debt transparency?,6,True,0.25
+29,box25,rephrase,What impact do geopolitical risks have on the economic forecast for Europe and Central Asia?,2,True,0.75
+29,box5,rephrase,What impact do geopolitical risks have on the economic forecast for Europe and Central Asia?,9,True,0.75
+30,box25,rephrase,How do public services vary in high-income versus low-income countries?,5,True,0.5714285714285714
+30,box5,rephrase,How do public services vary in high-income versus low-income countries?,15,True,0.5714285714285714
+32,box25,rephrase,What is the comparative effectiveness of macroeconomic models against alternative methods in predicting commodity prices?,1,True,0.4
+32,box5,rephrase,What is the comparative effectiveness of macroeconomic models against alternative methods in predicting commodity prices?,3,True,0.4
+33,box25,rephrase,What are the latest advancements regarding the economic conditions in Latin America and the Caribbean region?,1,True,0.4444444444444444
+33,box5,rephrase,What are the latest advancements regarding the economic conditions in Latin America and the Caribbean region?,16,True,0.4444444444444444
+35,box25,rephrase,What are the distinctions in the economic forecasts for East Asia and the Pacific compared to Sub-Saharan Africa?,1,True,0.6666666666666666
+35,box5,rephrase,What are the distinctions in the economic forecasts for East Asia and the Pacific compared to Sub-Saharan Africa?,60,True,0.6666666666666666
+39,box25,rephrase,What effects does a decline in global economic growth have on the debt levels of low- and middle-income countries (LMICs)?,32,False,0.36363636363636365
+39,box5,rephrase,What effects does a decline in global economic growth have on the debt levels of low- and middle-income countries (LMICs)?,34,False,0.36363636363636365
+41,box25,rephrase,What are the primary elements contributing to operational effectiveness within the business environment?,26,False,0.2857142857142857
+41,box5,rephrase,What are the primary elements contributing to operational effectiveness within the business environment?,56,False,0.2857142857142857
+42,box25,rephrase,What obstacles do businesses face when striving for environmental sustainability?,1,True,0.3333333333333333
+42,box5,rephrase,What obstacles do businesses face when striving for environmental sustainability?,70,True,0.3333333333333333
+43,box25,rephrase,What are the current developments in the market for precious metals and fertilizers?,1,False,0.5
+43,box5,rephrase,What are the current developments in the market for precious metals and fertilizers?,11,False,0.5
+44,box25,rephrase,Do geopolitical risks significantly influence the economic outlook of LMICs?,6,True,0.7142857142857143
+44,box5,rephrase,Do geopolitical risks significantly influence the economic outlook of LMICs?,96,True,0.7142857142857143
+46,box25,rephrase,What are the distinctions in the economic forecasts for Europe and Central Asia compared to those for the Middle East and North Africa?,2,True,0.7272727272727273
+46,box5,rephrase,What are the distinctions in the economic forecasts for Europe and Central Asia compared to those for the Middle East and North Africa?,14,True,0.7272727272727273
+55,box25,rephrase,What impact does the economic condition in East Asia and the Pacific have on international commerce?,2,True,0.5
+55,box5,rephrase,What impact does the economic condition in East Asia and the Pacific have on international commerce?,20,True,0.5
+56,box25,rephrase,Does a stronger US dollar have a notable effect on the debt servicing costs of low and middle-income countries (LMICs)?,4,True,0.5833333333333334
+56,box5,rephrase,Does a stronger US dollar have a notable effect on the debt servicing costs of low and middle-income countries (LMICs)?,19,True,0.5833333333333334
+1,box25,short,Global economic outlook risks,19,True,1.0
+1,box5,short,Global economic outlook risks,34,True,1.0
+2,box25,short,Climate change banking sector impacts emerging markets,1,True,0.8571428571428571
+2,box5,short,Climate change banking sector impacts emerging markets,3,True,0.8571428571428571
+4,box25,short,sovereign-bank nexus debt distressed vs stable economies,1,True,0.5714285714285714
+4,box5,short,sovereign-bank nexus debt distressed vs stable economies,25,True,0.5714285714285714
+6,box25,short,small states fiscal challenges,1,True,1.0
+6,box5,short,small states fiscal challenges,11,True,1.0
+7,box25,short,Climate financing gap EMDEs significance,4,False,1.0
+7,box5,short,Climate financing gap EMDEs significance,1,False,1.0
+8,box25,short,Global GDP growth and commodity prices impact,2,True,1.0
+8,box5,short,Global GDP growth and commodity prices impact,120,True,1.0
+12,box25,short,Recent economic developments East Asia Pacific,4,True,1.0
+12,box5,short,Recent economic developments East Asia Pacific,8,True,1.0
+13,box25,short,Latin America vs Sub-Saharan Africa economic outlook,1,True,0.7142857142857143
+13,box5,short,Latin America vs Sub-Saharan Africa economic outlook,17,True,0.7142857142857143
+15,box25,short,Economic outlook Europe vs. Middle East,1,True,0.8333333333333334
+15,box5,short,Economic outlook Europe vs. Middle East,24,True,0.8333333333333334
+16,box25,short,Factors driving LMIC debt servicing costs,3,True,0.8333333333333334
+16,box5,short,Factors driving LMIC debt servicing costs,120,True,0.8333333333333334
+17,box25,short,risks sovereign bank nexus,1,True,0.5
+17,box5,short,risks sovereign bank nexus,22,True,0.5
+19,box25,short,Managing climate risks in EMDEs,5,False,0.75
+19,box5,short,Managing climate risks in EMDEs,14,False,0.75
+20,box25,short,public investment economic growth role,1,True,1.0
+20,box5,short,public investment economic growth role,1,True,1.0
+22,box25,short,Middle East oil prices impact global economy,1,True,0.7142857142857143
+22,box5,short,Middle East oil prices impact global economy,155,True,0.7142857142857143
+23,box25,short,US dollar strength LMICs debt implications,7,False,0.8333333333333334
+23,box5,short,US dollar strength LMICs debt implications,51,False,0.8333333333333334
+24,box25,short,Key risks to global economic growth report,7,True,1.0
+24,box5,short,Key risks to global economic growth report,36,True,1.0
+25,box25,short,Private creditors in LMICs' debt?,9,True,1.0
+25,box5,short,Private creditors in LMICs' debt?,81,True,1.0
+26,box25,short,Debt transparency challenges for LMICs,1,True,1.0
+26,box5,short,Debt transparency challenges for LMICs,2,True,1.0
+29,box25,short,Geopolitical risks Europe Central Asia economy outlook,1,True,0.8571428571428571
+29,box5,short,Geopolitical risks Europe Central Asia economy outlook,8,True,0.8571428571428571
+30,box25,short,Public services differences high-income vs low-income economies,2,True,0.8571428571428571
+30,box5,short,Public services differences high-income vs low-income economies,11,True,0.8571428571428571
+32,box25,short,macroeconomic models vs commodity price forecasting,1,True,0.6666666666666666
+32,box5,short,macroeconomic models vs commodity price forecasting,1,True,0.6666666666666666
+33,box25,short,Recent economic developments Latin America Caribbean,3,True,1.0
+33,box5,short,Recent economic developments Latin America Caribbean,23,True,1.0
+35,box25,short,Economic outlooks East Asia Pacific vs Sub-Saharan Africa,1,True,0.875
+35,box5,short,Economic outlooks East Asia Pacific vs Sub-Saharan Africa,41,True,0.875
+39,box25,short,Weakening global growth LMICs debt implications,4,True,1.0
+39,box5,short,Weakening global growth LMICs debt implications,9,True,1.0
+41,box25,short,Key components operational efficiency business climate,1,False,1.0
+41,box5,short,Key components operational efficiency business climate,14,False,1.0
+42,box25,short,challenges environmental sustainability business practices,1,True,1.0
+42,box5,short,challenges environmental sustainability business practices,64,True,1.0
+43,box25,short,recent trends commodity markets precious metals fertilizers,1,True,1.0
+43,box5,short,recent trends commodity markets precious metals fertilizers,12,True,1.0
+44,box25,short,Geopolitical risks LMICs economic outlook,4,True,1.0
+44,box5,short,Geopolitical risks LMICs economic outlook,82,True,1.0
+46,box25,short,Economic outlook Europe vs. Middle East & North Africa,2,True,0.75
+46,box5,short,Economic outlook Europe vs. Middle East & North Africa,13,True,0.75
+55,box25,short,Economic situation East Asia Pacific global trade impact,3,False,0.875
+55,box5,short,Economic situation East Asia Pacific global trade impact,19,False,0.875
+56,box25,short,US dollar strength LMICs debt servicing costs impact,4,True,0.875
+56,box5,short,US dollar strength LMICs debt servicing costs impact,13,True,0.875

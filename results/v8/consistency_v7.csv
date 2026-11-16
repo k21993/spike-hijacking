@@ -1,0 +1,15 @@
+corpus,model,compared,identical,rank1_changed
+biomedical,colqwen,752,1.0000,0
+biomedical,colpali,712,1.0000,0
+biomedical,colqwen2,768,1.0000,0
+biomedical,colsmol,616,1.0000,0
+biomedical,colnomic,760,1.0000,0
+biomedical,tomoro,832,1.0000,0
+biomedical,dse,784,1.0000,0
+economics,colqwen,336,1.0000,0
+economics,colpali,248,1.0000,0
+economics,colqwen2,304,1.0000,0
+economics,colsmol,280,1.0000,0
+economics,colnomic,256,1.0000,0
+economics,tomoro,288,1.0000,0
+economics,dse,304,1.0000,0

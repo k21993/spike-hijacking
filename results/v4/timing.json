@@ -1,0 +1,22 @@
+{
+  "threads": 32,
+  "pages": 1016,
+  "pooling": {
+    "1": {
+      "median_s": 0.2981826066970825,
+      "relative_to_maxsim": 18.862498020496346
+    },
+    "2": {
+      "median_s": 0.21600055694580078,
+      "relative_to_maxsim": 13.663808640439186
+    },
+    "4": {
+      "median_s": 0.14158236980438232,
+      "relative_to_maxsim": 8.956247313530756
+    },
+    "inf": {
+      "median_s": 0.01580822467803955,
+      "relative_to_maxsim": 1.0
+    }
+  }
+}

@@ -1,0 +1,43 @@
+statistic,condition,a,b,n_a,n_b,estimate,cluster_lo,cluster_hi,query_lo,query_hi,query_interval,dropped_draws
+rate,box25,colqwen,,94,,0.425532,0.345218,0.51087,0.330442,0.526469,Wilson,0
+rate,box25,colpali,,89,,0.629213,0.521739,0.741959,0.525469,0.722265,Wilson,0
+rate,box25,colqwen2,,96,,0.666667,0.588235,0.742857,0.567563,0.752944,Wilson,0
+rate,box25,colsmol,,77,,0.844156,0.755814,0.926471,0.747061,0.908542,Wilson,0
+rate,box25,colnomic,,95,,0.536842,0.445942,0.621374,0.437095,0.633725,Wilson,0
+rate,box25,tomoro,,104,,0.846154,0.769894,0.919203,0.764618,0.903028,Wilson,0
+rate,box25,dse,,98,,0.173469,0.0978076,0.255841,0.11122,0.260353,Wilson,0
+paired_diff,box25,colqwen,dse,79,79,0.278481,0.178571,0.37931,0.151899,0.405063,query bootstrap (round-7 helper),0
+own_set_diff,box25,colqwen,dse,94,98,0.252063,0.154984,0.350429,0.123257,0.370651,Newcombe,0
+paired_diff,box25,colpali,dse,72,72,0.458333,0.287825,0.61429,0.333333,0.583333,query bootstrap (round-7 helper),0
+own_set_diff,box25,colpali,dse,89,98,0.455744,0.32028,0.590238,0.320423,0.567697,Newcombe,0
+paired_diff,box25,colqwen2,dse,82,82,0.47561,0.387097,0.571429,0.365854,0.585366,query bootstrap (round-7 helper),0
+own_set_diff,box25,colqwen2,dse,96,98,0.493197,0.405936,0.57901,0.361401,0.599587,Newcombe,0
+paired_diff,box25,colsmol,dse,64,64,0.703125,0.579671,0.83871,0.59375,0.8125,query bootstrap (round-7 helper),0
+own_set_diff,box25,colsmol,dse,77,98,0.670686,0.562744,0.774956,0.540394,0.760244,Newcombe,0
+paired_diff,box25,colnomic,dse,81,81,0.382716,0.268763,0.48612,0.271605,0.493827,query bootstrap (round-7 helper),0
+own_set_diff,box25,colnomic,dse,95,98,0.363373,0.255272,0.463379,0.231092,0.47853,Newcombe,0
+paired_diff,box25,tomoro,dse,85,85,0.694118,0.6,0.793103,0.588235,0.788235,query bootstrap (round-7 helper),0
+own_set_diff,box25,tomoro,dse,104,98,0.672684,0.579979,0.761606,0.553534,0.757003,Newcombe,0
+paired_diff,box25,tomoro,colsmol,67,67,-0.0149254,-0.150024,0.121622,-0.149254,0.104478,query bootstrap (round-7 helper),0
+own_set_diff,box25,tomoro,colsmol,104,77,0.001998,-0.110803,0.125481,-0.101895,0.114524,Newcombe,0
+rate,box5,colqwen,,94,,0.202128,0.114943,0.297625,0.133394,0.294253,Wilson,0
+rate,box5,colpali,,89,,0.460674,0.358679,0.561798,0.360895,0.563707,Wilson,0
+rate,box5,colqwen2,,96,,0.4375,0.35526,0.526896,0.342567,0.537243,Wilson,0
+rate,box5,colsmol,,77,,0.61039,0.486477,0.736161,0.498709,0.711579,Wilson,0
+rate,box5,colnomic,,95,,0.178947,0.0999775,0.267327,0.114835,0.268016,Wilson,0
+rate,box5,tomoro,,104,,0.548077,0.455446,0.637363,0.452416,0.640312,Wilson,0
+rate,box5,dse,,98,,0.0816327,0.022982,0.145833,0.0419436,0.152884,Wilson,0
+paired_diff,box5,colqwen,dse,79,79,0.139241,0.0422535,0.247197,0.0632911,0.227848,query bootstrap (round-7 helper),0
+own_set_diff,box5,colqwen,dse,94,98,0.120495,0.0227656,0.229785,0.0214941,0.220806,Newcombe,0
+paired_diff,box5,colpali,dse,72,72,0.402778,0.257565,0.530904,0.277778,0.527778,query bootstrap (round-7 helper),0
+own_set_diff,box5,colpali,dse,89,98,0.379042,0.266118,0.485208,0.256434,0.489455,Newcombe,0
+paired_diff,box5,colqwen2,dse,82,82,0.353659,0.26506,0.453515,0.243902,0.463415,query bootstrap (round-7 helper),0
+own_set_diff,box5,colqwen2,dse,96,98,0.355867,0.282238,0.43189,0.23717,0.463217,Newcombe,0
+paired_diff,box5,colsmol,dse,64,64,0.59375,0.460521,0.730769,0.46875,0.703125,query bootstrap (round-7 helper),0
+own_set_diff,box5,colsmol,dse,77,98,0.528757,0.408027,0.660181,0.396283,0.637452,Newcombe,0
+paired_diff,box5,colnomic,dse,81,81,0.111111,0.0123419,0.214286,0.0246914,0.197531,query bootstrap (round-7 helper),0
+own_set_diff,box5,colnomic,dse,95,98,0.0973147,0.00692734,0.187115,0.00146459,0.194826,Newcombe,0
+paired_diff,box5,tomoro,dse,85,85,0.470588,0.379983,0.565217,0.364706,0.576471,query bootstrap (round-7 helper),0
+own_set_diff,box5,tomoro,dse,104,98,0.466444,0.370485,0.555766,0.347164,0.566856,Newcombe,0
+paired_diff,box5,tomoro,colsmol,67,67,-0.0895522,-0.222259,0.0540726,-0.238806,0.0597015,query bootstrap (round-7 helper),0
+own_set_diff,box5,tomoro,colsmol,104,77,-0.0623127,-0.185471,0.0646828,-0.201562,0.0825322,Newcombe,0

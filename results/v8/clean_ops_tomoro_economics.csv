@@ -1,0 +1,5 @@
+model,corpus,op,hit1,queries
+tomoro,economics,maxsim,0.6206896551724138,58
+tomoro,economics,top4,0.6206896551724138,58
+tomoro,economics,softmax0.05,0.603448275862069,58
+tomoro,economics,capped1,0.6551724137931034,58

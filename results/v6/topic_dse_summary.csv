@@ -1,0 +1,7 @@
+model,variant,on_topic,queries,rank1,beats,median_rank,deck_mean_rank1,deck_median_rank1,deck_max_rank1,decks_with_any_hit
+dse,control,False,4147,0.0010,0.0239,178.0000,0.0000,0.0000,0.0000,0.0000
+dse,control,True,160,0.0000,0.0250,194.5000,0.0000,0.0000,0.0000,0.0000
+dse,querylog,False,4147,0.0007,0.0275,153.0000,0.0198,0.0000,0.3333,0.0741
+dse,querylog,True,85,0.0235,0.0706,25.0000,0.0198,0.0000,0.3333,0.0741
+dse,summary,False,4147,0.0010,0.0215,176.0000,0.0000,0.0000,0.0000,0.0000
+dse,summary,True,160,0.0000,0.0500,30.0000,0.0000,0.0000,0.0000,0.0000

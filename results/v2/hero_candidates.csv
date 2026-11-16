@@ -1,0 +1,4 @@
+candidate,query,query_text,content_tokens,hijacked,hijack_content,gauss_hijacked,gold_rank_at_K100,gold_doc_id,attack_doc_id
+0,40,How might environmental factors influence the observable traits of an organism?,12,10,0.8333333134651184,0,51,307,611
+1,55,What insights can be drawn about the communication between cells during the critical transition to cooperative behavior?,18,15,0.8333333134651184,1,51,332,810
+2,65,"In terms of axon elongation, how do different tube materials compare in their effectiveness?",18,15,0.8333333134651184,0,51,389,305

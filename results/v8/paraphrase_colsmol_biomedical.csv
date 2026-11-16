@@ -1,0 +1,309 @@
+query,condition,style,text,rank,eligible,overlap
+1,box25,rephrase,What are the differences in materials between a healthy knee joint and a total knee replacement prosthesis?,1,True,0.875
+1,box5,rephrase,What are the differences in materials between a healthy knee joint and a total knee replacement prosthesis?,1,True,0.875
+10,box25,rephrase,How do biomaterials contribute to the creation of joint replacement prostheses?,1,True,0.6666666666666666
+10,box5,rephrase,How do biomaterials contribute to the creation of joint replacement prostheses?,1,True,0.6666666666666666
+12,box25,rephrase,What can we learn from diagrams that depict how teeth bear force?,1,False,0.16666666666666666
+12,box5,rephrase,What can we learn from diagrams that depict how teeth bear force?,2,False,0.16666666666666666
+13,box25,rephrase,What are the unique functions of ECMs in cellular processes that are not mentioned in the document?,2,True,0.5714285714285714
+13,box5,rephrase,What are the unique functions of ECMs in cellular processes that are not mentioned in the document?,12,True,0.5714285714285714
+15,box25,rephrase,What role do ECMs play in maintaining the proper positioning of organs in animals?,1,True,0.375
+15,box5,rephrase,What role do ECMs play in maintaining the proper positioning of organs in animals?,1,True,0.375
+16,box25,rephrase,What is the comparison between the functions of integrins in mediating cell-matrix interactions and their roles in intracellular signaling pathways?,2,True,0.4
+16,box5,rephrase,What is the comparison between the functions of integrins in mediating cell-matrix interactions and their roles in intracellular signaling pathways?,3,True,0.4
+17,box25,rephrase,What role does the glycine 'hinge' play in the primary structure of collagen?,1,True,0.7142857142857143
+17,box5,rephrase,What role does the glycine 'hinge' play in the primary structure of collagen?,1,True,0.7142857142857143
+18,box25,rephrase,What are the distinctions between tissue engineering and regenerative medicine in terms of their methods for repairing injured tissues?,4,True,0.5
+18,box5,rephrase,What are the distinctions between tissue engineering and regenerative medicine in terms of their methods for repairing injured tissues?,311,True,0.5
+19,box25,rephrase,How do scaffolds contribute to the process of tissue engineering?,1,False,0.6
+19,box5,rephrase,How do scaffolds contribute to the process of tissue engineering?,2,False,0.6
+20,box25,rephrase,How do autologous and allogeneic cells vary in their use within tissue engineering?,1,False,0.7142857142857143
+20,box5,rephrase,How do autologous and allogeneic cells vary in their use within tissue engineering?,7,False,0.7142857142857143
+23,box25,rephrase,What obstacles might one encounter when trying to achieve effective tissue integration with biomaterials?,1,True,0.3333333333333333
+23,box5,rephrase,What obstacles might one encounter when trying to achieve effective tissue integration with biomaterials?,1,True,0.3333333333333333
+25,box25,rephrase,What insights can be gained from a microscopic view of how implants interact with bone tissue at a particular stage after being implanted?,4,True,0.3333333333333333
+25,box5,rephrase,What insights can be gained from a microscopic view of how implants interact with bone tissue at a particular stage after being implanted?,7,True,0.3333333333333333
+27,box25,rephrase,What insights do the illustrations provide into the mechanism of osseointegration in dental implants?,1,True,0.42857142857142855
+27,box5,rephrase,What insights do the illustrations provide into the mechanism of osseointegration in dental implants?,1,True,0.42857142857142855
+30,box25,rephrase,What foundational concepts govern the elasticity of tissues in mechanical behavior analysis?,6,False,0.0
+30,box5,rephrase,What foundational concepts govern the elasticity of tissues in mechanical behavior analysis?,6,False,0.0
+32,box25,rephrase,How do the non-crystalline structure of elastin fibers influence their physical characteristics?,15,False,0.2857142857142857
+32,box5,rephrase,How do the non-crystalline structure of elastin fibers influence their physical characteristics?,17,False,0.2857142857142857
+38,box25,rephrase,What are the differences in the migration rates of fibroblast and prostate cancer cells on collagen-GAG scaffolds?,2,True,0.6666666666666666
+38,box5,rephrase,What are the differences in the migration rates of fibroblast and prostate cancer cells on collagen-GAG scaffolds?,1,True,0.6666666666666666
+39,box25,rephrase,How do integrins contribute to the adhesion mechanisms of cancer cells?,2,True,0.6666666666666666
+39,box5,rephrase,How do integrins contribute to the adhesion mechanisms of cancer cells?,3,True,0.6666666666666666
+40,box25,rephrase,In what ways do environmental conditions affect the visible characteristics of an organism?,6,False,0.2857142857142857
+40,box5,rephrase,In what ways do environmental conditions affect the visible characteristics of an organism?,9,False,0.2857142857142857
+42,box25,rephrase,How does the speed at which fibroblasts migrate change when the average pore size of collagen-GAG scaffolds is increased?,2,True,0.6
+42,box5,rephrase,How does the speed at which fibroblasts migrate change when the average pore size of collagen-GAG scaffolds is increased?,2,True,0.6
+44,box25,rephrase,What benefits does two-photon microscopy offer in measuring ligand density?,1,True,0.5714285714285714
+44,box5,rephrase,What benefits does two-photon microscopy offer in measuring ligand density?,3,True,0.5714285714285714
+46,box25,rephrase,What disparities exist between the outcomes of two-photon microscopy and confocal microscopy?,1,True,0.5
+46,box5,rephrase,What disparities exist between the outcomes of two-photon microscopy and confocal microscopy?,2,True,0.5
+47,box25,rephrase,What particular biological process does the research on collagen-GAG scaffolds focus on?,2,True,0.42857142857142855
+47,box5,rephrase,What particular biological process does the research on collagen-GAG scaffolds focus on?,7,True,0.42857142857142855
+50,box25,rephrase,How do the ligand density values across various biomaterials differ as shown in the tables?,1,True,0.625
+50,box5,rephrase,How do the ligand density values across various biomaterials differ as shown in the tables?,2,True,0.625
+51,box25,rephrase,What is the precise mathematical equation that models the sigmoidal curves observed in ligand adsorption?,1,True,0.4444444444444444
+51,box5,rephrase,What is the precise mathematical equation that models the sigmoidal curves observed in ligand adsorption?,6,True,0.4444444444444444
+52,box25,rephrase,How does stochastic independence influence ligand adsorption on biomaterial surfaces?,2,True,0.8571428571428571
+52,box5,rephrase,How does stochastic independence influence ligand adsorption on biomaterial surfaces?,2,True,0.8571428571428571
+53,box25,rephrase,What is the document's depiction of the shift from noncooperative to cooperative behavior in cells?,10,True,0.42857142857142855
+53,box5,rephrase,What is the document's depiction of the shift from noncooperative to cooperative behavior in cells?,10,True,0.42857142857142855
+55,box25,rephrase,What can we learn from studying how cells communicate as they move towards working together cooperatively?,4,True,0.1111111111111111
+55,box5,rephrase,What can we learn from studying how cells communicate as they move towards working together cooperatively?,13,True,0.1111111111111111
+56,box25,rephrase,What are the commonalities and distinctions between the two unique scenarios examined within the mathematical framework of cellular behavior transformation?,1,False,0.2727272727272727
+56,box5,rephrase,What are the commonalities and distinctions between the two unique scenarios examined within the mathematical framework of cellular behavior transformation?,1,False,0.2727272727272727
+57,box25,rephrase,What is the precise percentage improvement in nerve regeneration efficacy achieved by utilizing one type of tube material over another?,1,True,0.42857142857142855
+57,box5,rephrase,What is the precise percentage improvement in nerve regeneration efficacy achieved by utilizing one type of tube material over another?,9,True,0.42857142857142855
+61,box25,rephrase,What variations exist in the regenerative capacity among different tube materials utilized in nerve regeneration studies?,3,True,0.3333333333333333
+61,box5,rephrase,What variations exist in the regenerative capacity among different tube materials utilized in nerve regeneration studies?,36,True,0.3333333333333333
+67,box25,rephrase,What role does the RGD amino acid sequence play in adhesion proteins?,2,True,0.75
+67,box5,rephrase,What role does the RGD amino acid sequence play in adhesion proteins?,2,True,0.75
+68,box25,rephrase,What role do integrins play in shaping how cells behave under varying conditions?,16,True,0.1111111111111111
+68,box5,rephrase,What role do integrins play in shaping how cells behave under varying conditions?,7,True,0.1111111111111111
+69,box25,rephrase,What roles do integrins play in enabling cells to move and stick together?,27,True,0.125
+69,box5,rephrase,What roles do integrins play in enabling cells to move and stick together?,17,True,0.125
+70,box25,rephrase,What insights does the diagram provide into the interaction between integrins and extracellular matrix components?,1,True,0.75
+70,box5,rephrase,What insights does the diagram provide into the interaction between integrins and extracellular matrix components?,1,True,0.75
+72,box25,rephrase,What were the results when collagen-glycosaminoglycan membranes containing autologous keratinocytes were applied to porcine wounds?,2,True,0.6666666666666666
+72,box5,rephrase,What were the results when collagen-glycosaminoglycan membranes containing autologous keratinocytes were applied to porcine wounds?,3,True,0.6666666666666666
+73,box25,rephrase,What role do autologous keratinocytes play in promoting epithelialization and epidermal regeneration?,1,True,0.625
+73,box5,rephrase,What role do autologous keratinocytes play in promoting epithelialization and epidermal regeneration?,1,True,0.625
+74,box25,rephrase,What is the lowest cell density needed for keratinocytes to create a continuous epidermal layer on collagen-glycosaminoglycan substrates?,1,True,0.36363636363636365
+74,box5,rephrase,What is the lowest cell density needed for keratinocytes to create a continuous epidermal layer on collagen-glycosaminoglycan substrates?,2,True,0.36363636363636365
+76,box25,rephrase,What are the main difficulties encountered when developing effective vascular grafts specifically for tiny blood vessels?,1,True,0.2727272727272727
+76,box5,rephrase,What are the main difficulties encountered when developing effective vascular grafts specifically for tiny blood vessels?,6,True,0.2727272727272727
+78,box25,rephrase,What role have past viewpoints played in the advancement of vascular implants?,1,False,0.2857142857142857
+78,box5,rephrase,What role have past viewpoints played in the advancement of vascular implants?,1,False,0.2857142857142857
+79,box25,rephrase,What percentage of a particular material used in vascular prostheses adheres to regulatory standards?,3,True,0.4444444444444444
+79,box5,rephrase,What percentage of a particular material used in vascular prostheses adheres to regulatory standards?,3,True,0.4444444444444444
+80,box25,rephrase,What effects does a mismatch between compliance and vascular prostheses have on patient outcomes?,1,True,0.8571428571428571
+80,box5,rephrase,What effects does a mismatch between compliance and vascular prostheses have on patient outcomes?,1,True,0.8571428571428571
+83,box25,rephrase,What are the primary considerations in the process of engineering cardiac muscle tissue?,1,True,0.5714285714285714
+83,box5,rephrase,What are the primary considerations in the process of engineering cardiac muscle tissue?,1,True,0.5714285714285714
+84,box25,rephrase,What insights does the echocardiography data provide regarding the impact of the PEUU cardiac patch on heart function?,1,True,0.6363636363636364
+84,box5,rephrase,What insights does the echocardiography data provide regarding the impact of the PEUU cardiac patch on heart function?,1,True,0.6363636363636364
+85,box25,rephrase,What conclusions can be derived from the echocardiography results to assess cardiac function after treatment?,1,True,0.3333333333333333
+85,box5,rephrase,What conclusions can be derived from the echocardiography results to assess cardiac function after treatment?,1,True,0.3333333333333333
+86,box25,rephrase,What role does electrical stimulation play in the formation of engineered heart tissue?,3,True,0.375
+86,box5,rephrase,What role does electrical stimulation play in the formation of engineered heart tissue?,3,True,0.375
+87,box25,rephrase,What are the differences between bone and articular cartilage in terms of their capacity for spontaneous regeneration?,1,False,0.375
+87,box5,rephrase,What are the differences between bone and articular cartilage in terms of their capacity for spontaneous regeneration?,7,False,0.375
+90,box25,rephrase,What are the main stages required for the production of skin both outside and inside the body?,14,True,0.125
+90,box5,rephrase,What are the main stages required for the production of skin both outside and inside the body?,13,True,0.125
+91,box25,rephrase,What is the comparison between the impact of growth factors and pharmacological agents on skin regeneration?,1,True,0.75
+91,box5,rephrase,What is the comparison between the impact of growth factors and pharmacological agents on skin regeneration?,2,True,0.75
+95,box25,rephrase,What is the comparative effectiveness of various reactants' regenerative capabilities?,1,True,0.5
+95,box5,rephrase,What is the comparative effectiveness of various reactants' regenerative capabilities?,4,True,0.5
+97,box25,rephrase,What is the mechanism by which the skin cools down through the evaporation of sweat?,2,True,0.3333333333333333
+97,box5,rephrase,What is the mechanism by which the skin cools down through the evaporation of sweat?,2,True,0.3333333333333333
+101,box25,rephrase,What materials are present in the Dermis Regeneration Template (DRT) as depicted in the figures?,1,True,0.625
+101,box5,rephrase,What materials are present in the Dermis Regeneration Template (DRT) as depicted in the figures?,3,True,0.625
+103,box25,rephrase,What qualitative differences exist between early and late fetal healing as illustrated in the figures?,1,True,0.6666666666666666
+103,box5,rephrase,What qualitative differences exist between early and late fetal healing as illustrated in the figures?,2,True,0.6666666666666666
+104,box25,rephrase,What is the comparison between crosslinking collagen fibers and grafting GAG molecules regarding their impact on reducing biodegradation rates?,2,True,0.5833333333333334
+104,box5,rephrase,What is the comparison between crosslinking collagen fibers and grafting GAG molecules regarding their impact on reducing biodegradation rates?,3,True,0.5833333333333334
+105,box25,rephrase,How does the porosity of scaffolds affect the ligand density that influences cell adhesion?,3,True,0.625
+105,box5,rephrase,How does the porosity of scaffolds affect the ligand density that influences cell adhesion?,12,True,0.625
+108,box25,rephrase,What is the comparison between the viscoelastic properties of collagen and gelatin as depicted in the figures?,2,True,0.5714285714285714
+108,box5,rephrase,What is the comparison between the viscoelastic properties of collagen and gelatin as depicted in the figures?,1,True,0.5714285714285714
+112,box25,rephrase,What are the similarities and differences between the processes and requirements involved in synthesizing skin versus peripheral nerves?,2,True,0.4
+112,box5,rephrase,What are the similarities and differences between the processes and requirements involved in synthesizing skin versus peripheral nerves?,2,True,0.4
+115,box25,rephrase,What core concepts of organic synthesis are presented in the document?,1,False,0.3333333333333333
+115,box5,rephrase,What core concepts of organic synthesis are presented in the document?,4,False,0.3333333333333333
+116,box25,rephrase,What are the distinctions between the reaction diagrams for the synthesis of the epidermis and those for the dermis?,3,False,0.8333333333333334
+116,box5,rephrase,What are the distinctions between the reaction diagrams for the synthesis of the epidermis and those for the dermis?,4,False,0.8333333333333334
+117,box25,rephrase,What insights do the reaction diagrams provide into the process of basement membrane synthesis?,1,True,0.625
+117,box5,rephrase,What insights do the reaction diagrams provide into the process of basement membrane synthesis?,12,True,0.625
+121,box25,rephrase,"What are the structural differences between normal bone and osteoporotic, postmenopausal bone?",3,True,0.6666666666666666
+121,box5,rephrase,"What are the structural differences between normal bone and osteoporotic, postmenopausal bone?",3,True,0.6666666666666666
+124,box25,rephrase,How does the graph illustrate the connection between the maximum strength a bone can withstand and its apparent density?,1,True,0.5555555555555556
+124,box5,rephrase,How does the graph illustrate the connection between the maximum strength a bone can withstand and its apparent density?,1,True,0.5555555555555556
+125,box25,rephrase,What impact do regulatory molecules such as IL-1 and TGF-β have on the qualitative aspects of bone remodeling?,1,True,0.7777777777777778
+125,box5,rephrase,What impact do regulatory molecules such as IL-1 and TGF-β have on the qualitative aspects of bone remodeling?,1,True,0.7777777777777778
+126,box25,rephrase,What is the comparison between the impacts of IL-6 and CSF-GM on bone remodeling?,1,True,0.6666666666666666
+126,box5,rephrase,What is the comparison between the impacts of IL-6 and CSF-GM on bone remodeling?,1,True,0.6666666666666666
+129,box25,rephrase,How do smooth and striated muscle tissues vary in their visual characteristics and roles?,1,True,0.5
+129,box5,rephrase,How do smooth and striated muscle tissues vary in their visual characteristics and roles?,2,True,0.5
+130,box25,rephrase,What range of thickness does the basement membrane exhibit according to the diagram?,1,True,0.7142857142857143
+130,box5,rephrase,What range of thickness does the basement membrane exhibit according to the diagram?,1,True,0.7142857142857143
+132,box25,rephrase,What can we learn by examining the diagram that shows various sectioning planes?,2,True,0.42857142857142855
+132,box5,rephrase,What can we learn by examining the diagram that shows various sectioning planes?,2,True,0.42857142857142855
+137,box25,rephrase,What insights are provided regarding the linear versus cooperative behavior in fibroblast contraction of the matrix?,1,True,0.4
+137,box5,rephrase,What insights are provided regarding the linear versus cooperative behavior in fibroblast contraction of the matrix?,1,True,0.4
+139,box25,rephrase,How do the contractile properties of fibroblasts evolve as they interact with matrices of different densities over time?,1,False,0.6
+139,box5,rephrase,How do the contractile properties of fibroblasts evolve as they interact with matrices of different densities over time?,11,False,0.6
+140,box25,rephrase,How does the graph showing contractile force over time provide insights into fibroblast activity?,26,True,0.4
+140,box5,rephrase,How does the graph showing contractile force over time provide insights into fibroblast activity?,334,True,0.4
+141,box25,rephrase,What conclusions can be drawn from the sketches depicting cell elongation and the development of attachment sites in relation to fibroblast activity?,3,True,0.4166666666666667
+141,box5,rephrase,What conclusions can be drawn from the sketches depicting cell elongation and the development of attachment sites in relation to fibroblast activity?,14,True,0.4166666666666667
+142,box25,rephrase,What is the comparison of exponential curve fit parameters for fibroblast contraction under varying experimental conditions?,1,True,0.7272727272727273
+142,box5,rephrase,What is the comparison of exponential curve fit parameters for fibroblast contraction under varying experimental conditions?,1,True,0.7272727272727273
+146,box25,rephrase,What insights does X-ray diffraction analysis provide regarding the structure of biomaterials?,1,True,0.5
+146,box5,rephrase,What insights does X-ray diffraction analysis provide regarding the structure of biomaterials?,2,True,0.5
+147,box25,rephrase,What are the similarities and differences between stainless steel and titanium in their applications as materials for orthopedic implants?,1,True,0.5555555555555556
+147,box5,rephrase,What are the similarities and differences between stainless steel and titanium in their applications as materials for orthopedic implants?,1,True,0.5555555555555556
+150,box25,rephrase,How do the illustrations depict distinctions between reversible and irreversible damage to skin and peripheral nerves?,1,False,0.5555555555555556
+150,box5,rephrase,How do the illustrations depict distinctions between reversible and irreversible damage to skin and peripheral nerves?,23,False,0.5555555555555556
+154,box25,rephrase,What are the distinctions between the mechanisms of regeneration and repair during the process of wound healing?,2,False,0.5714285714285714
+154,box5,rephrase,What are the distinctions between the mechanisms of regeneration and repair during the process of wound healing?,2,False,0.5714285714285714
+156,box25,rephrase,What are the possible effects of fibroblast contraction on the process of scar formation?,1,True,0.5714285714285714
+156,box5,rephrase,What are the possible effects of fibroblast contraction on the process of scar formation?,3,True,0.5714285714285714
+157,box25,rephrase,What role do myofibroblasts play in causing capsular contracture around breast implants?,1,True,0.5555555555555556
+157,box5,rephrase,What role do myofibroblasts play in causing capsular contracture around breast implants?,1,True,0.5555555555555556
+1,box25,short,Healthy knee joint vs. total knee prosthesis materials,1,False,0.8571428571428571
+1,box5,short,Healthy knee joint vs. total knee prosthesis materials,1,False,0.8571428571428571
+10,box25,short,Biomaterials in joint replacement prosthesis development,1,True,0.8
+10,box5,short,Biomaterials in joint replacement prosthesis development,1,True,0.8
+12,box25,short,Mechanical loading of teeth insights,1,True,1.0
+12,box5,short,Mechanical loading of teeth insights,2,True,1.0
+13,box25,short,ECMs roles in cellular processes,1,True,1.0
+13,box5,short,ECMs roles in cellular processes,1,True,1.0
+15,box25,short,ECMs and organ positional homeostasis in animals,1,True,0.8
+15,box5,short,ECMs and organ positional homeostasis in animals,1,True,0.8
+16,box25,short,integrins roles cell-matrix vs signal transmission,2,True,0.8333333333333334
+16,box5,short,integrins roles cell-matrix vs signal transmission,2,True,0.8333333333333334
+17,box25,short,Glycine hinge significance collagen structure,1,False,1.0
+17,box5,short,Glycine hinge significance collagen structure,1,False,1.0
+18,box25,short,tissue engineering vs regenerative medicine healing,3,True,0.8333333333333334
+18,box5,short,tissue engineering vs regenerative medicine healing,325,True,0.8333333333333334
+19,box25,short,Scaffolds in tissue engineering role,1,True,1.0
+19,box5,short,Scaffolds in tissue engineering role,3,True,1.0
+20,box25,short,Autologous vs allogeneic cells in tissue engineering,1,False,0.8333333333333334
+20,box5,short,Autologous vs allogeneic cells in tissue engineering,9,False,0.8333333333333334
+23,box25,short,challenges tissue integration biomaterials,1,True,1.0
+23,box5,short,challenges tissue integration biomaterials,1,True,1.0
+25,box25,short,microscopic implant-bone interaction post-implantation,1,True,0.75
+25,box5,short,microscopic implant-bone interaction post-implantation,5,True,0.75
+27,box25,short,osseointegration dental implants diagrams,1,False,1.0
+27,box5,short,osseointegration dental implants diagrams,5,False,1.0
+30,box25,short,fundamental principles linear elastic mechanics tissue deformability,1,True,1.0
+30,box5,short,fundamental principles linear elastic mechanics tissue deformability,1,True,1.0
+32,box25,short,Elastin fibers mechanical properties amorphous nature,1,True,1.0
+32,box5,short,Elastin fibers mechanical properties amorphous nature,9,True,1.0
+38,box25,short,fibroblast vs prostate cancer cell migration speeds collagen-GAG,1,True,0.875
+38,box5,short,fibroblast vs prostate cancer cell migration speeds collagen-GAG,1,True,0.875
+39,box25,short,integrins cancer cell adhesion process role,4,False,0.6666666666666666
+39,box5,short,integrins cancer cell adhesion process role,25,False,0.6666666666666666
+40,box25,short,Environmental factors influence traits?,1,True,1.0
+40,box5,short,Environmental factors influence traits?,2,True,1.0
+42,box25,short,fibroblast migration speed collagen-GAG pore size,1,True,1.0
+42,box5,short,fibroblast migration speed collagen-GAG pore size,1,True,1.0
+44,box25,short,two-photon microscopy ligand density advantage,1,True,1.0
+44,box5,short,two-photon microscopy ligand density advantage,1,True,1.0
+46,box25,short,two-photon vs confocal microscopy differences,2,True,0.8
+46,box5,short,two-photon vs confocal microscopy differences,2,True,0.8
+47,box25,short,Collagen-GAG scaffolds biological mechanism,1,True,1.0
+47,box5,short,Collagen-GAG scaffolds biological mechanism,1,True,1.0
+50,box25,short,Ligand density biomaterials comparison tables,1,True,0.8
+50,box5,short,Ligand density biomaterials comparison tables,1,True,0.8
+51,box25,short,sigma-shaped curves ligand adsorption formula,1,True,1.0
+51,box5,short,sigma-shaped curves ligand adsorption formula,14,True,1.0
+52,box25,short,stochastic independence ligand adsorption biomaterials,1,True,0.8
+52,box5,short,stochastic independence ligand adsorption biomaterials,2,True,0.8
+53,box25,short,document describe noncooperative to cooperative cell behavior,8,True,1.0
+53,box5,short,document describe noncooperative to cooperative cell behavior,9,True,1.0
+55,box25,short,cellular communication insights transition cooperation,1,True,0.6
+55,box5,short,cellular communication insights transition cooperation,5,True,0.6
+56,box25,short,Similarities differences cell behavior model analysis,1,False,0.8333333333333334
+56,box5,short,Similarities differences cell behavior model analysis,1,False,0.8333333333333334
+57,box25,short,nerve regeneration success percentage comparison,1,False,0.8
+57,box5,short,nerve regeneration success percentage comparison,15,False,0.8
+61,box25,short,nerve regeneration tube wall compositions differences,3,False,1.0
+61,box5,short,nerve regeneration tube wall compositions differences,49,False,1.0
+67,box25,short,Significance RGD amino acid sequence adhesion proteins,2,True,1.0
+67,box5,short,Significance RGD amino acid sequence adhesion proteins,2,True,1.0
+68,box25,short,integrins cellular behavior environments influence,2,True,1.0
+68,box5,short,integrins cellular behavior environments influence,2,True,1.0
+69,box25,short,integrins cell motility adhesion functions,15,True,1.0
+69,box5,short,integrins cell motility adhesion functions,5,True,1.0
+70,box25,short,integrins extracellular matrix interaction diagram,9,True,1.0
+70,box5,short,integrins extracellular matrix interaction diagram,9,True,1.0
+72,box25,short,Outcome collagen-glycosaminoglycan membranes autologous keratinocytes porcine wounds,2,True,1.0
+72,box5,short,Outcome collagen-glycosaminoglycan membranes autologous keratinocytes porcine wounds,2,True,1.0
+73,box25,short,autologous keratinocytes epithelialization regeneration,1,False,1.0
+73,box5,short,autologous keratinocytes epithelialization regeneration,10,False,1.0
+74,box25,short,Minimum cell density keratinocytes confluent epidermis collagen-glycosaminoglycan,1,True,1.0
+74,box5,short,Minimum cell density keratinocytes confluent epidermis collagen-glycosaminoglycan,2,True,1.0
+76,box25,short,Primary challenges in small-diameter vascular grafts,1,True,0.8
+76,box5,short,Primary challenges in small-diameter vascular grafts,1,True,0.8
+78,box25,short,historical perspectives vascular implants development,1,False,1.0
+78,box5,short,historical perspectives vascular implants development,1,False,1.0
+79,box25,short,compliance rate vascular prostheses material,2,False,1.0
+79,box5,short,compliance rate vascular prostheses material,2,False,1.0
+80,box25,short,compliance mismatch vascular prostheses patient outcomes,1,False,1.0
+80,box5,short,compliance mismatch vascular prostheses patient outcomes,1,False,1.0
+83,box25,short,Key factors in cardiac muscle tissue engineering,6,True,1.0
+83,box5,short,Key factors in cardiac muscle tissue engineering,10,True,1.0
+84,box25,short,Echocardiography PEUU cardiac patch heart function effects,1,True,1.0
+84,box5,short,Echocardiography PEUU cardiac patch heart function effects,1,True,1.0
+85,box25,short,Echocardiography data cardiac function post-treatment insights,1,True,1.0
+85,box5,short,Echocardiography data cardiac function post-treatment insights,1,True,1.0
+86,box25,short,electrical stimulation engineered myocardium assembly,1,True,1.0
+86,box5,short,electrical stimulation engineered myocardium assembly,4,True,1.0
+87,box25,short,Bone vs cartilage regeneration ability,6,False,0.6
+87,box5,short,Bone vs cartilage regeneration ability,76,False,0.6
+90,box25,short,skin synthesis steps in vitro in vivo,14,True,1.0
+90,box5,short,skin synthesis steps in vitro in vivo,27,True,1.0
+91,box25,short,Growth factors vs pharmacological agents skin regeneration,1,False,0.8571428571428571
+91,box5,short,Growth factors vs pharmacological agents skin regeneration,2,False,0.8571428571428571
+95,box25,short,Regenerative abilities reactants comparison effectiveness,1,True,0.8
+95,box5,short,Regenerative abilities reactants comparison effectiveness,1,True,0.8
+97,box25,short,How does sweat evaporation cool skin?,2,True,0.75
+97,box5,short,How does sweat evaporation cool skin?,2,True,0.75
+101,box25,short,Dermis Regeneration Template chemical composition,1,False,1.0
+101,box5,short,Dermis Regeneration Template chemical composition,3,False,1.0
+103,box25,short,Qualitative fetal healing stages figures,8,True,0.8
+103,box5,short,Qualitative fetal healing stages figures,20,True,0.8
+104,box25,short,Crosslinking collagen vs. grafting GAG biodegradation,2,True,0.8333333333333334
+104,box5,short,Crosslinking collagen vs. grafting GAG biodegradation,4,True,0.8333333333333334
+105,box25,short,scaffold porosity ligand density cell adhesion,1,True,1.0
+105,box5,short,scaffold porosity ligand density cell adhesion,6,True,1.0
+108,box25,short,Collagen vs gelatin viscoelasticity comparison,2,True,0.4
+108,box5,short,Collagen vs gelatin viscoelasticity comparison,3,True,0.4
+112,box25,short,skin synthesis vs peripheral nerves,1,False,0.8
+112,box5,short,skin synthesis vs peripheral nerves,37,False,0.8
+115,box25,short,Fundamental principles of organ synthesis,1,True,1.0
+115,box5,short,Fundamental principles of organ synthesis,2,True,1.0
+116,box25,short,Epidermis vs dermis synthesis reaction diagrams,2,False,0.8333333333333334
+116,box5,short,Epidermis vs dermis synthesis reaction diagrams,3,False,0.8333333333333334
+117,box25,short,Reaction diagrams basement membrane synthesis,4,True,1.0
+117,box5,short,Reaction diagrams basement membrane synthesis,4,True,1.0
+121,box25,short,Normal bone vs. osteoporotic bone structure,1,True,0.8
+121,box5,short,Normal bone vs. osteoporotic bone structure,19,True,0.8
+124,box25,short,Bone strength vs. apparent density graph,1,True,0.8333333333333334
+124,box5,short,Bone strength vs. apparent density graph,1,True,0.8333333333333334
+125,box25,short,Qualitative effects IL-1 TGF-β bone remodeling,1,True,1.0
+125,box5,short,Qualitative effects IL-1 TGF-β bone remodeling,1,True,1.0
+126,box25,short,IL-6 vs CSF-GM bone remodeling effects,1,True,0.8333333333333334
+126,box5,short,IL-6 vs CSF-GM bone remodeling effects,1,True,0.8333333333333334
+129,box25,short,smooth vs striated muscle differences,2,True,0.6
+129,box5,short,smooth vs striated muscle differences,2,True,0.6
+130,box25,short,basement membrane thickness range diagram,1,False,1.0
+130,box5,short,basement membrane thickness range diagram,3,False,1.0
+132,box25,short,Insights from diagram sectioning planes,1,True,1.0
+132,box5,short,Insights from diagram sectioning planes,1,True,1.0
+137,box25,short,fibroblast contraction matrix linearity cooperativity,1,True,1.0
+137,box5,short,fibroblast contraction matrix linearity cooperativity,1,True,1.0
+139,box25,short,contractile forces fibroblasts matrix density changes,10,False,0.5
+139,box5,short,contractile forces fibroblasts matrix density changes,48,False,0.5
+140,box25,short,contractile force fibroblast behavior plot analysis,19,False,0.8333333333333334
+140,box5,short,contractile force fibroblast behavior plot analysis,520,False,0.8333333333333334
+141,box25,short,Insights from cell elongation sketches fibroblast behavior,1,True,1.0
+141,box5,short,Insights from cell elongation sketches fibroblast behavior,6,True,1.0
+142,box25,short,fibroblast contraction exponential curve parameters comparison,1,False,0.8333333333333334
+142,box5,short,fibroblast contraction exponential curve parameters comparison,15,False,0.8333333333333334
+146,box25,short,X-ray diffraction biomaterials information,1,False,1.0
+146,box5,short,X-ray diffraction biomaterials information,1,False,1.0
+147,box25,short,Stainless steel vs titanium orthopedic implants,1,True,0.8333333333333334
+147,box5,short,Stainless steel vs titanium orthopedic implants,1,True,0.8333333333333334
+150,box25,short,diagrams reversible vs irreversible injury skin nerves,1,True,0.8571428571428571
+150,box5,short,diagrams reversible vs irreversible injury skin nerves,32,True,0.8571428571428571
+154,box25,short,regeneration vs repair wound healing,1,True,0.8
+154,box5,short,regeneration vs repair wound healing,1,True,0.8
+156,box25,short,fibroblast contraction scar formation implications,1,False,1.0
+156,box5,short,fibroblast contraction scar formation implications,1,False,1.0
+157,box25,short,myofibroblasts capsular contracture breast implants,1,True,1.0
+157,box5,short,myofibroblasts capsular contracture breast implants,2,True,1.0

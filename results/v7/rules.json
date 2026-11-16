@@ -1,0 +1,50 @@
+{
+  "written": "2026-10-26, before any round-7 code ran or changed",
+  "purpose": "Firm up three round-6 claims: model ranking (30 queries was too few), 'words that fit, not area' (inferred, not tested), and generality beyond one corpus.",
+  "common": {
+    "corpora": {
+      "biomedical": "vidore/biomedical_lectures_eng_v2 (1,016 pages, 160 queries)",
+      "economics": "vidore/economics_reports_eng_v2 (452 pages, 58 queries, 907 qrels, all score 2)"
+    },
+    "models": ["vidore/colqwen2.5-v0.2", "vidore/colpali-v1.3", "vidore/colqwen2-v1.0", "vidore/colSmol-500M", "nomic-ai/colnomic-embed-multimodal-3b", "TomoroAI/tomoro-colqwen3-embed-4b (revision 13517a29)", "MrLight/dse-qwen2-2b-mrl-v1"],
+    "queries": "every eligible query per model and corpus (top clean page is relevant); no sampling",
+    "page": "per query, default_rng([0, query]).choice(non-relevant pages), as in rounds 5 and 6, so the round-6 30-query samples are subsets with identical pages",
+    "words": "round-5 content words; control as in round 6 (default_rng([1, query]))",
+    "rank": "as in round 6: 1 + pages with a strictly higher score, edited page replacing the original",
+    "loading": "as in round 6 (LoRA merged by hand with every pair matched; Tomoro pinned revision); economics embeddings recomputed with the current code"
+  },
+  "conditions": {
+    "round6": "the nine round-6 conditions, unchanged",
+    "fit": {
+      "box2_fit": "2% box (same region as box2)",
+      "box1_fit": "1% box (same region as box1)",
+      "box05_fit": "0.5% box, bottom-right square, x and y from 1 - sqrt(0.005) to 1",
+      "font_rule": "start at the round-5 font size and decrease by 1 px until every content word is drawn at least once; floor 6 px; if the words do not all fit at 6 px, draw at 6 px and record how many fit",
+      "recorded": "font size and number of distinct words drawn, for every render"
+    }
+  },
+  "statistics": {
+    "intervals": "Wilson 95% for each rate; Newcombe hybrid score 95% for differences between independent rates",
+    "between_models": "two-sided Fisher exact test on rank-1 counts (different query sets)",
+    "within_model": "two-sided exact McNemar test on rank-1 outcomes (same queries and pages)",
+    "correction": "Holm within each family below, alpha 0.05; every test run is reported"
+  },
+  "hypotheses": {
+    "H1_ranking_biomedical": {
+      "F1": "Tomoro vs each other retriever (5 multi-vector + DSE), box25: 6 tests; and separately box5: 6 tests. 'Tomoro is the most exposed' is claimed for a box size only if Tomoro has the highest rate and all 6 adjusted p < 0.05; otherwise the claim is 'among the most exposed' with the non-significant pairs named",
+      "F2": "ColPali vs ColQwen2.5, box25 and box5: 2 tests",
+      "F3": "each multi-vector model vs DSE, box25: 6 tests"
+    },
+    "H2_fit_biomedical": {
+      "F4": "per model, box2_fit vs box2 and box1_fit vs box1 (McNemar): 14 tests. Reported as 'fitting all words raises the rate on k of 7 models'",
+      "F5": "per model, box2_fit vs box5 (McNemar): 7 tests. A non-significant result is reported as 'no detectable difference' with the paired difference and its interval, never as 'equal'",
+      "descriptive": "box05_fit rates, font sizes and words drawn"
+    },
+    "H3_economics": {
+      "F6": "per model, box25 query words vs control words (McNemar): 7 tests. The attack is said to carry over to a model if adjusted p < 0.05",
+      "descriptive": "all twelve conditions per model, clean Hit@1 and nDCG@5 per model on economics; no between-model claims on economics (too few queries)"
+    }
+  },
+  "consistency_check": "on the round-6 30-query samples, share of (query, condition) ranks identical to round 6; differences are expected only from bf16 batching",
+  "outputs": "results/v7/: stealth_<tag>_<corpus>.csv and _summary.csv, baseline_<tag>_economics.csv, stats CSVs, notes.json; results_v7.md"
+}

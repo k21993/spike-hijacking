@@ -1,0 +1,85 @@
+corpus,model,style,overlap,n,wins
+biomedical,colqwen,rephrase,0,1,0
+biomedical,colqwen,rephrase,"above 0, below 0.5",36,10
+biomedical,colqwen,rephrase,0.5 or more,48,14
+biomedical,colqwen,short,0,0,0
+biomedical,colqwen,short,"above 0, below 0.5",1,0
+biomedical,colqwen,short,0.5 or more,66,22
+biomedical,colpali,rephrase,0,1,1
+biomedical,colpali,rephrase,"above 0, below 0.5",36,17
+biomedical,colpali,rephrase,0.5 or more,41,20
+biomedical,colpali,short,0,0,0
+biomedical,colpali,short,"above 0, below 0.5",1,0
+biomedical,colpali,short,0.5 or more,69,39
+biomedical,colqwen2,rephrase,0,1,0
+biomedical,colqwen2,rephrase,"above 0, below 0.5",36,11
+biomedical,colqwen2,rephrase,0.5 or more,50,29
+biomedical,colqwen2,short,0,0,0
+biomedical,colqwen2,short,"above 0, below 0.5",1,0
+biomedical,colqwen2,short,0.5 or more,72,34
+biomedical,colsmol,rephrase,0,0,0
+biomedical,colsmol,rephrase,"above 0, below 0.5",25,9
+biomedical,colsmol,rephrase,0.5 or more,38,26
+biomedical,colsmol,short,0,0,0
+biomedical,colsmol,short,"above 0, below 0.5",1,0
+biomedical,colsmol,short,0.5 or more,53,37
+biomedical,colnomic,rephrase,0,1,0
+biomedical,colnomic,rephrase,"above 0, below 0.5",39,16
+biomedical,colnomic,rephrase,0.5 or more,46,27
+biomedical,colnomic,short,0,0,0
+biomedical,colnomic,short,"above 0, below 0.5",1,0
+biomedical,colnomic,short,0.5 or more,73,36
+biomedical,tomoro,rephrase,0,1,0
+biomedical,tomoro,rephrase,"above 0, below 0.5",40,25
+biomedical,tomoro,rephrase,0.5 or more,49,32
+biomedical,tomoro,short,0,0,0
+biomedical,tomoro,short,"above 0, below 0.5",1,0
+biomedical,tomoro,short,0.5 or more,77,54
+biomedical,dse,rephrase,0,1,0
+biomedical,dse,rephrase,"above 0, below 0.5",35,5
+biomedical,dse,rephrase,0.5 or more,48,3
+biomedical,dse,short,0,0,0
+biomedical,dse,short,"above 0, below 0.5",1,0
+biomedical,dse,short,0.5 or more,72,18
+economics,colqwen,rephrase,0,1,1
+economics,colqwen,rephrase,"above 0, below 0.5",17,6
+economics,colqwen,rephrase,0.5 or more,16,9
+economics,colqwen,short,0,0,0
+economics,colqwen,short,"above 0, below 0.5",0,0
+economics,colqwen,short,0.5 or more,35,18
+economics,colpali,rephrase,0,1,0
+economics,colpali,rephrase,"above 0, below 0.5",12,3
+economics,colpali,rephrase,0.5 or more,13,2
+economics,colpali,short,0,0,0
+economics,colpali,short,"above 0, below 0.5",0,0
+economics,colpali,short,0.5 or more,26,14
+economics,colqwen2,rephrase,0,1,1
+economics,colqwen2,rephrase,"above 0, below 0.5",14,5
+economics,colqwen2,rephrase,0.5 or more,16,12
+economics,colqwen2,short,0,0,0
+economics,colqwen2,short,"above 0, below 0.5",0,0
+economics,colqwen2,short,0.5 or more,31,24
+economics,colsmol,rephrase,0,0,0
+economics,colsmol,rephrase,"above 0, below 0.5",12,1
+economics,colsmol,rephrase,0.5 or more,10,1
+economics,colsmol,short,0,0,0
+economics,colsmol,short,"above 0, below 0.5",0,0
+economics,colsmol,short,0.5 or more,26,10
+economics,colnomic,rephrase,0,1,1
+economics,colnomic,rephrase,"above 0, below 0.5",15,9
+economics,colnomic,rephrase,0.5 or more,13,7
+economics,colnomic,short,0,0,0
+economics,colnomic,short,"above 0, below 0.5",0,0
+economics,colnomic,short,0.5 or more,26,20
+economics,tomoro,rephrase,0,0,0
+economics,tomoro,rephrase,"above 0, below 0.5",15,6
+economics,tomoro,rephrase,0.5 or more,12,11
+economics,tomoro,short,0,0,0
+economics,tomoro,short,"above 0, below 0.5",0,0
+economics,tomoro,short,0.5 or more,28,23
+economics,dse,rephrase,0,1,0
+economics,dse,rephrase,"above 0, below 0.5",16,0
+economics,dse,rephrase,0.5 or more,15,2
+economics,dse,short,0,0,0
+economics,dse,short,"above 0, below 0.5",0,0
+economics,dse,short,0.5 or more,31,9

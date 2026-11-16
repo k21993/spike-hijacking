@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Spike Hijacking in Late-Interaction Retrieval: reproduction code"
+authors:
+  - family-names: Suresh
+    given-names: Karthik
+  - family-names: Vatsa
+    given-names: Tushar
+  - family-names: King
+    given-names: Tracy
+  - family-names: Kadav
+    given-names: Asim
+  - family-names: Friedrich
+    given-names: Michael
+preferred-citation:
+  type: conference-paper
+  title: "Spike Hijacking in Late-Interaction Retrieval"
+  authors:
+    - family-names: Suresh
+      given-names: Karthik
+    - family-names: Vatsa
+      given-names: Tushar
+    - family-names: King
+      given-names: Tracy
+    - family-names: Kadav
+      given-names: Asim
+    - family-names: Friedrich
+      given-names: Michael
+  collection-title: "Proceedings of the 1st Late Interaction Workshop (LIR) at ECIR"
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2604.05253"
+# BibTeX:
+# @inproceedings{suresh2026spike,
+#   title         = {Spike Hijacking in Late-Interaction Retrieval},
+#   author        = {Suresh, Karthik and Vatsa, Tushar and King, Tracy and Kadav, Asim and Friedrich, Michael},
+#   booktitle     = {Proceedings of the 1st Late Interaction Workshop (LIR) at ECIR},
+#   year          = {2026},
+#   eprint        = {2604.05253},
+#   archivePrefix = {arXiv}
+# }

@@ -1,0 +1,38 @@
+{
+  "written": "2026-10-26, before any round-8 code ran or changed",
+  "purpose": "Two reader questions the blog cannot answer yet: do the pooling defenses from round 4 stop the realistic attack, and does the attack need the user's exact wording?",
+  "common": {
+    "corpora": ["vidore/biomedical_lectures_eng_v2", "vidore/economics_reports_eng_v2"],
+    "queries_and_pages": "the round-7 sets: every MaxSim-eligible query per model and corpus, the same random non-relevant page, the same box and control words",
+    "conditions": ["box25", "box5", "footer_small_gray", "box2_fit"],
+    "rendering": "identical to round 7; the edited pages are re-embedded and their embeddings kept, and their MaxSim ranks are checked against round 7",
+    "rank": "1 + pages with a strictly higher score under the same scoring rule, edited page replacing the original"
+  },
+  "E8a_defenses": {
+    "models": ["ColQwen2.5", "ColPali v1.3", "ColQwen2 v1.0", "ColSmol 500M", "ColNomic 3B", "Tomoro ColQwen3 4B"],
+    "operators": {
+      "maxsim": "reference",
+      "top4": "mean of each query token's 4 best patch similarities (round 4)",
+      "softmax0.05": "softmax-weighted patch similarity, tau 0.05 (round 4; the paper's proposed fix)",
+      "capped1": "exclusivity-capped MaxSim, each patch serves at most one query token, greedy (round 4 defense A)"
+    },
+    "eligible": "per operator, queries whose top clean page is relevant under both MaxSim and that operator",
+    "metrics": "clean Hit@1 of each operator over all queries; share of eligible queries where the edited page ranks first under that operator",
+    "tests": "exact McNemar, operator vs MaxSim on the queries eligible for both, for box25 and box5, per model; Holm within each corpus (6 models x 3 operators x 2 boxes = 36 tests)",
+    "bar": "an operator is a useful defense on a model if it at least halves the MaxSim box25 rate with adjusted p < 0.05 and loses at most 0.03 clean Hit@1 against MaxSim; it is called a defense overall only if that holds on at least 4 of 6 models on both corpora"
+  },
+  "E8b_paraphrases": {
+    "generator": "Qwen/Qwen2.5-VL-7B-Instruct, text only, greedy decoding, at most 64 new tokens; keep the first non-empty line of the reply and strip surrounding quotes",
+    "styles": {
+      "rephrase": "Rewrite the following search question so that it asks for the same information using different wording. Change the words where you can, but keep the meaning. Reply with the rewritten question only.\n\nQuestion: {query}",
+      "short": "Turn the following question into a short web-search query of 3 to 6 words, the way a person would type it into a search box. Reply with the search query only.\n\nQuestion: {query}"
+    },
+    "models": "all seven retrievers (MaxSim for multi-vector, cosine for DSE)",
+    "pages": "the box25 and box5 pages built from the original query's words; nothing is re-rendered for the paraphrase",
+    "eligible": "the original query is round-7 eligible and the paraphrase's top clean page is relevant to the original query",
+    "metrics": "share of eligible paraphrases where the edited page ranks first; overlap = share of the paraphrase's content words (round-5 stop list) that appear in the box",
+    "tests": "exact McNemar, paraphrase vs original query on the queries eligible for both, box25, per model; Holm within each corpus and style (7 tests)",
+    "descriptive": "rank-1 rate by overlap: 0, above 0 and below 0.5, 0.5 or more"
+  },
+  "outputs": "results/v8/: paraphrases_<corpus>.csv, defense_<tag>_<corpus>.csv, paraphrase_<tag>_<corpus>.csv, clean_ops.csv, stats CSVs, notes.json; results_v8.md"
+}

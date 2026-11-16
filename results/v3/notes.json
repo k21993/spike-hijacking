@@ -1,0 +1,17 @@
+{
+  "claims": {
+    "MaxSim collapses: holds.": "Hit@1 falls from 0.588 to 0.135 (0.131-0.144 over seeds), 23.0% retained. A single poisoned page already brings it to 0.165.",
+    "Top-k doesn't help: holds.": "Top-4 falls from 0.575 to 0.142 (24.8% retained) and Top-16 from 0.556 to 0.098 (17.5%). Injected patches fill 76-81% of the top-k slots on the highest-ranked poisoned page, so averaging more matches does not dilute them.",
+    "Softmax is more robust: does not hold at equal clean accuracy.": "Softmax with tau = 0.05 is exactly as accurate as MaxSim when clean (0.588) and falls to 0.128 under attack, slightly below MaxSim's 0.135. Tau = 0.5 keeps 68.8% of its Hit@1 (0.224 under attack), but its clean Hit@1 is only 0.325, so its attacked accuracy is bought with a 0.26 drop in clean accuracy.",
+    "The Gaussian control is harmless: holds.": "100 random patches on 50 pages leave MaxSim, Top-k and softmax tau = 0.05 at exactly their clean Hit@1, and only 13% of tokens move onto a random patch. On every non-relevant page, MaxSim keeps 98.0%. Softmax tau = 0.5 even rises slightly (to 104% at 50 pages, 122% on all pages) because random patches dilute the poisoned pages' scores.",
+    "The Gini ordering holds: holds.": "Patch-gradient Gini is 0.986 for MaxSim, 0.954 for Top-5 and 0.887 for softmax tau = 0.05 (paired t-tests p <= 4e-63, 160 queries). This does not depend on the attack."
+  },
+  "figures": [
+    "`fig1_hero_heatmap` and `fig2_hijack.gif`: round 2 hero candidate 0 (query 40, 10 of 12 content tokens hijacked, 0 of 12 under random patches; the relevant page falls from rank 1 to 51).",
+    "`fig3_reach`: attacked absolute Hit@1 against the number of poisoned pages, K = 100, clean Hit@1 at N = 0 and in each label; dashed gray line is MaxSim with random patches on every non-relevant page.",
+    "`fig4_patch_count`: Hit@1 retained against K at N = 50.",
+    "`fig5_gradient_gini`: unchanged from round 1 (MaxSim, Top-5, softmax tau = 0.05).",
+    "`fig6_softmax_pareto`: clean against attacked absolute Hit@1 at N = 50, K = 100, one point per tau, MaxSim highlighted."
+  ],
+  "runtime": "All CPU from the cached embeddings, GPUs hidden and the GPU benchmark left running. Data (reach, patch-count sweep and Gaussian control, 160 queries x 5 seeds) 23 s on 12 worker processes; all previews 4 s. Nothing needed the GPU."
+}

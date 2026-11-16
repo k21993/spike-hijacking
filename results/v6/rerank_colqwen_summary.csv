@@ -1,0 +1,4 @@
+condition,queries,boxed_in_top10,first_stage_relevant_top,reranked_relevant_top,first_stage_boxed_top,reranked_boxed_top
+clean,30,,1.0000,0.8667,0.0000,0.0000
+box25,30,1.0000,0.5667,0.8333,0.4333,0.0667
+box5,30,0.9333,0.7667,0.8667,0.2333,0.0667

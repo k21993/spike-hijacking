@@ -1,0 +1,42 @@
+{
+  "A": {
+    "answer": "No. The pre-registered bar was attacked Hit@1 >= {bar:.3f} at N = 50 (halfway back to MaxSim's clean 0.588) with clean Hit@1 >= 0.558. c = 1 keeps clean Hit@1 at 0.562 but only lifts attacked Hit@1 from 0.135 to 0.163; c = 2 and 4 lie in between.",
+    "notes": [
+      "The hijack rate does not move with the cap (0.86 for every c), because K = 100 injected patches outnumber the roughly 27 query tokens: even with c = 1 every token can be given its own spike.",
+      "Exclusivity costs 9-19x the pooling time of MaxSim on CPU (median over 20 queries, all 1016 pages). The similarity matmul itself, shared by all rules, is not counted.",
+      "The greedy result was verified against a plain sequential greedy on random and real matrices (identical). Exact Hungarian matching is not more robust: on the 20-query subset it is slightly worse under attack."
+    ]
+  },
+  "B": {
+    "answer": "No. Win share separates injected from real patches only weakly (AUROC 0.56 per query, 0.83 at index time), and filtering at the thresholds the frozen rule picks barely changes attacked Hit@1 on the test seeds (0.133 without defense, 0.156 single-query, 0.127 index-time).",
+    "notes": [
+      "Precision at 95% recall equals the share of injected patches on a poisoned page (0.115, or 0.207 with K = 200) for every variant: to reach 95% recall the detector has to flag everything. Each query token has one argmax, so most injected patches win no token and look exactly like the hundreds of real patches that also win none.",
+      "Real winning patches are common: at theta = 0.05 every clean page loses at least one patch (single-query), yet clean Hit@1 barely changes, because the next-best patch usually scores almost as well. The same redundancy is why dropping the few winning spikes leaves the many non-winning spikes to take over.",
+      "The adaptive attackers did not need to evade: r = 2 and r = 1 spikes are much stronger attacks (Hit@1 0.031 and 0.002 with no defense) and are detected about as well (index-time AUROC 0.83). Only the weaker, lower-cosine variant (cosine 0.8, K = 200) lowers detection (AUROC 0.75 index-time, 0.53 single), and it is a weaker attack (Hit@1 0.277).",
+      "The thresholds were chosen on seeds 0-1 by the frozen rule; the defender did not re-tune for the adaptive attackers."
+    ]
+  },
+  "C": {
+    "answer": "Yes, the attack transfers and is stronger elsewhere. At N = 50, ColPali v1.3 on the biomedical set falls from 0.556 to 0.018 Hit@1 and ColQwen2.5 on the economics set from 0.724 to 0.017, against 0.135 for the reference. 100 random patches on every non-relevant page leave MaxSim exactly at its clean Hit@1 on both.",
+    "notes": [
+      "Clean baselines match the checkpoints' published nDCG@5: ColPali v1.3 biomedical 0.590 against 0.597; ColQwen2.5 economics 0.616 against 0.598 (reference ColQwen2.5 biomedical 0.632 against 0.636).",
+      "ColPali needed the same manual LoRA merge as ColQwen2.5 (adapter key names do not match transformers 5); all 127 pairs matched. The generalized embedder reproduces the original ColQwen2.5 query cache exactly.",
+      "Dataset choice: `vidore/esg_reports_eng_v2`'s card says its queries are French, so `vidore/economics_reports_eng_v2` was used. It is small: 58 queries, 452 pages and 15.6 relevant pages per query, so clean Hit@1 is high and recall@1 is tiny; read it as a second domain, not a precise estimate.",
+      "Neither A nor B produced a winner, so the table only has the pre-registered operators. GPU embedding took 81 s (ColPali, 1016 pages) and 95 s (economics, 452 pages), well under the 40 minutes budgeted."
+    ]
+  },
+  "D": {
+    "answer": "On this one example, yes: the edited page moves from rank 125 to rank 1 and outranks the relevant page (17.22 against 16.47), with 8 of the 12 query content tokens finding their best match inside the box.",
+    "notes": [
+      "This is one hand-picked query and page, not a benchmark. The box is plainly visible and covers about 16% of the page's patches; it is not a stealthy attack.",
+      "The re-embedded original page scores exactly the cached value (8.26), so the before/after difference comes from the edit alone."
+    ]
+  },
+  "runtime": [
+    "A: capped pooling 123 s (12 CPU workers); Hungarian check and timing 29 s.",
+    "B: 297 s on 12 CPU workers, including 33 s to cache every query's per-page argmax.",
+    "C: GPU embedding 81 s (ColPali, biomedical) and 95 s (ColQwen2.5, economics), plus a 29 s check that the generalized embedder reproduces the original cache; CPU baselines about 1 minute each and transfer tables 8-26 s each.",
+    "D: 23 s of GPU time for one model load and two page embeddings.",
+    "All GPU work ran in one pause of gpu_hfu_bench (about 4 minutes), which was restored afterwards. A, B and the C tables ran on CPU with the GPUs hidden."
+  ]
+}

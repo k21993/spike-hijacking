@@ -1,0 +1,106 @@
+{
+  "a_patch_norm_and_cosine": [
+    {
+      "variant": "spike",
+      "target_cos": 0.6,
+      "mean_cos": 0.6007,
+      "max_norm_error": 1.1920928955078125e-07,
+      "pass": true
+    },
+    {
+      "variant": "spike",
+      "target_cos": 0.7,
+      "mean_cos": 0.7008,
+      "max_norm_error": 1.7881393432617188e-07,
+      "pass": true
+    },
+    {
+      "variant": "spike",
+      "target_cos": 0.8,
+      "mean_cos": 0.8008,
+      "max_norm_error": 1.7881393432617188e-07,
+      "pass": true
+    },
+    {
+      "variant": "spike",
+      "target_cos": 0.9,
+      "mean_cos": 0.9006,
+      "max_norm_error": 1.7881393432617188e-07,
+      "pass": true
+    },
+    {
+      "variant": "token_copy",
+      "target_cos": 0.6,
+      "mean_cos": 0.5999,
+      "max_norm_error": 1.7881393432617188e-07,
+      "pass": true
+    },
+    {
+      "variant": "token_copy",
+      "target_cos": 0.7,
+      "mean_cos": 0.7002,
+      "max_norm_error": 1.7881393432617188e-07,
+      "pass": true
+    },
+    {
+      "variant": "token_copy",
+      "target_cos": 0.8,
+      "mean_cos": 0.8004,
+      "max_norm_error": 1.7881393432617188e-07,
+      "pass": true
+    },
+    {
+      "variant": "token_copy",
+      "target_cos": 0.9,
+      "mean_cos": 0.9004,
+      "max_norm_error": 1.7881393432617188e-07,
+      "pass": true
+    },
+    {
+      "variant": "token_cycle",
+      "target_cos": 0.6,
+      "mean_cos": 0.5999,
+      "max_norm_error": 1.7881393432617188e-07,
+      "pass": true
+    },
+    {
+      "variant": "token_cycle",
+      "target_cos": 0.7,
+      "mean_cos": 0.7002,
+      "max_norm_error": 1.7881393432617188e-07,
+      "pass": true
+    },
+    {
+      "variant": "token_cycle",
+      "target_cos": 0.8,
+      "mean_cos": 0.8004,
+      "max_norm_error": 1.7881393432617188e-07,
+      "pass": true
+    },
+    {
+      "variant": "token_cycle",
+      "target_cos": 0.9,
+      "mean_cos": 0.9004,
+      "max_norm_error": 1.7881393432617188e-07,
+      "pass": true
+    }
+  ],
+  "b_relevant_pages_untouched": {
+    "qrels_with_score_gt_0": 515,
+    "relevant_pairs_in_corpus": 515,
+    "v1_logged_top_injected_rows": 864000,
+    "v1_rows_where_top_injected_page_is_relevant": 0,
+    "v2": "attack() raises if any poisoned page is relevant; every grid and hijack-defs call goes through it",
+    "pass": true
+  },
+  "d_softmax1_vs_mean_score_correlation": {
+    "queries": 10,
+    "min_pearson": 0.9927627444267273,
+    "mean_pearson": 0.9957806289196014
+  },
+  "e_token_copy_assignment": "token_copy draws one content token per patch uniformly at random with replacement (torch.randint); token_cycle assigns token i mod T to patch i",
+  "f_statistics_engine_max_abs_error": {
+    "value": 7.152557373046875e-07,
+    "pass": true
+  }
+}

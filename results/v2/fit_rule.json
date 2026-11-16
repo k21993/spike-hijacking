@@ -1,0 +1,19 @@
+{
+  "written": "2026-10-23, before any v2 grid result existed",
+  "rows": "every grid setting (shared draws, K = 100, variant, cosine, poisoned pages N, selection rule) crossed with every retained metric and every hijack definition",
+  "retained_metrics": ["hit1", "hit5", "hit10", "recall1", "recall5", "recall10"],
+  "hijack_definitions": ["top", "mean", "median"],
+  "hijack_operator": "maxsim",
+  "values": "mean over seeds 0-4; retained = attacked / clean per operator, in percent",
+  "terms": {
+    "maxsim": "abs(R_maxsim - 27.8) / 5",
+    "top4": "abs(R_top4 - 29.3) / 5",
+    "topk_spread": "max(0, max(R_top1, R_top4, R_top16) - min(R_top1, R_top4, R_top16) - 5) / 5",
+    "hijack": "abs(H - 0.70) / 0.10",
+    "softmax": "min over tau in {0.01, 0.05, 0.1, 0.5, 1.0} of abs(R_softmax_tau - 67.6) / 8, reporting the tau"
+  },
+  "score": "sum of the five terms, lower is better",
+  "ties": "lower score, then hijack definition in the order listed, then metric in the order listed, then smaller N",
+  "miss": "a target misses when its term exceeds 1 (topk_spread: when it is above 0)",
+  "after_fit": "the winner is taken as is; no further tuning"
+}

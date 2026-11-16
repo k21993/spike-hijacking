@@ -1,0 +1,5 @@
+model,condition,words,rank1,beats,median_rank,median_before,hijack,hijack_before,eligible,sampled
+colqwen2,box25,query,0.6667,0.6667,1.0000,416.0000,0.6498,0.1297,96,30
+colqwen2,box25,control,0.0000,0.0000,269.0000,416.0000,0.1693,0.1297,96,30
+colqwen2,box5,query,0.4333,0.4333,2.0000,416.0000,0.4278,0.0329,96,30
+colqwen2,box5,control,0.0000,0.0000,330.0000,416.0000,0.0510,0.0329,96,30

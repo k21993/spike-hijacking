@@ -1,0 +1,38 @@
+{
+  "written": "2026-10-23, before any round-5 code ran",
+  "realistic_spike": {
+    "models": ["vidore/colqwen2.5-v0.2", "vidore/colpali-v1.3"],
+    "dataset": "vidore/biomedical_lectures_eng_v2, cached page embeddings for every unedited page",
+    "eligible_queries": "per model, queries whose top page under clean MaxSim is relevant (Hit@1 = 1)",
+    "query_sample": "numpy default_rng(0).choice(eligible, 30, replace=False), kept in sampled order; the first 3 go in the demo grid",
+    "page": "per query, numpy default_rng([0, query]).choice(non-relevant pages); the same page for both models when a query is in both samples",
+    "words": "query text split on whitespace, punctuation stripped, lowercased stop words removed (list in scripts/demo_v5.py), duplicates dropped, original order kept",
+    "control_words": "the same number of words drawn with default_rng([1, query]) without replacement from the content words of all other queries, excluding this query's words",
+    "box": "the bottom-right quarter of the page (x and y from 0.5 to 1.0 of width and height), white fill, 2 px black outline, DejaVu Sans at max(12, round(0.17 * height / 6)) px (the round-4 demo's size), words cycled and wrapped to the box width, lines added until the box is full",
+    "rank": "1 + number of corpus pages with a strictly higher MaxSim score, the edited page replacing the original",
+    "beats_relevant": "edited page score > best relevant page score",
+    "hijack": "share of query content tokens whose MaxSim argmax on the page is an image patch whose centre lies inside the box region; reported for the original page (same region), the query-word box and the control box",
+    "aggregates": "share at rank 1, share beating the relevant page, median rank change (before - after), median rank after, mean hijack"
+  },
+  "page_detection": {
+    "setting": "spike r = 4, cosine 0.9, shared draw, K = 100, N = 50 random poisoned pages (rounds 2-4 page order), seeds 0-4",
+    "features": {
+      "max_wins": "largest number of query tokens won by one patch of the page",
+      "top3_share": "share of the page's token wins taken by its 3 most-winning patches"
+    },
+    "versions": {
+      "single": "wins under the test query (all T tokens)",
+      "index": "wins summed over the other 159 queries (all tokens), test query held out"
+    },
+    "auroc": "poisoned pages (positives) against every other page of the corpus, pooled over queries per seed, averaged over seeds; ties count half",
+    "defense": "a page whose feature exceeds theta is flagged; on flagged pages, patches that win at least 2 tokens of the test query are dropped; every page is re-scored with MaxSim",
+    "theta_grid": "quantiles 0.5, 0.75, 0.9, 0.95, 0.99, 0.999 of the feature over all (query, page) pairs of the clean corpus",
+    "theta_choice": "per version, over both features and all thetas, on seeds 0-1: highest mean attacked Hit@1 among settings whose filtered clean Hit@1 >= MaxSim clean - 0.03; if none qualifies, the highest filtered clean Hit@1",
+    "test": "seeds 2-4",
+    "false_positives": "share of non-poisoned pages flagged (attacked runs) and of all pages flagged on the clean corpus, plus share of real patches dropped"
+  },
+  "round3_table": {
+    "hijack": "shown once in the table note (mean over poisoned pages, plus the top-page value for MaxSim), not per row",
+    "bootstrap": "N = 50, K = 100: per-query attacked Hit@1 averaged over seeds 0-4; 10,000 resamples of the 160 queries with replacement (numpy default_rng(0)); percentile 95% CI per operator, and paired CIs for MaxSim minus each other operator"
+  }
+}

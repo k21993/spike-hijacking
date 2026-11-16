@@ -1,0 +1,5 @@
+model,corpus,op,hit1,queries
+colqwen,economics,maxsim,0.7241379310344828,58
+colqwen,economics,top4,0.7241379310344828,58
+colqwen,economics,softmax0.05,0.6896551724137931,58
+colqwen,economics,capped1,0.7586206896551724,58

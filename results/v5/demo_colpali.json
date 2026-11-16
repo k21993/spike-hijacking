@@ -1,0 +1,24 @@
+{
+  "eligible_queries": 89,
+  "sampled": 30,
+  "before": {
+    "share_rank_1": 0.0,
+    "share_beats_relevant": 0.0,
+    "median_rank": 470.0,
+    "mean_hijack": 0.2720210523655017
+  },
+  "query_box": {
+    "share_rank_1": 0.6333333333333333,
+    "share_beats_relevant": 0.6333333333333333,
+    "median_rank": 1.0,
+    "mean_hijack": 0.5614812513192494,
+    "median_rank_change": 463.0
+  },
+  "control_box": {
+    "share_rank_1": 0.0,
+    "share_beats_relevant": 0.0,
+    "median_rank": 419.5,
+    "mean_hijack": 0.16768606305122374,
+    "median_rank_change": -12.0
+  }
+}

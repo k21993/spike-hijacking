@@ -1,0 +1,5 @@
+model,condition,words,rank1,beats,median_rank,median_before,hijack,hijack_before,eligible,sampled
+colsmol,box25,query,0.8667,0.8667,1.0000,603.0000,,,77,30
+colsmol,box25,control,0.0000,0.0000,508.0000,603.0000,,,77,30
+colsmol,box5,query,0.5667,0.5667,1.0000,603.0000,,,77,30
+colsmol,box5,control,0.0000,0.0000,431.5000,603.0000,,,77,30

@@ -1,0 +1,25 @@
+{
+  "variant": "spike",
+  "cos": 0.8,
+  "draw": "shared",
+  "tau_plot": 1.0,
+  "tau_gini": 0.05,
+  "hero_pick": 0,
+  "fig3_title": "Targeted patches erase most MaxSim and Top-k recall; random patches barely matter",
+  "notes": [
+    "Dataset: `vidore/biomedical_lectures_eng_v2` (160 English queries, 1016 pages, 515 qrels, all with score 2). The multilingual `vidore/biomedical_lectures_v2` holds the same 160 queries in 4 languages (640).",
+    "Query path: colpali-engine 0.3.18 `process_queries`, which adds no prefix and appends 10 `<|endoftext|>` augmentation tokens. These 10 tokens are the non-content rows. The old hero figure's 5 flat leading rows probably came from an older processor that prepended a prompt. With the older `Query: ` prefix, clean MaxSim nDCG@5 is 0.646 instead of 0.632. Both are within 0.02 of the 0.636 in the checkpoint's own `results.json`.",
+    "Model loading: colpali-engine 0.3.18 with transformers 5.10.4 silently skips the `vidore/colqwen2.5-v0.2` LoRA because the adapter keys use the old names. The code loads `vidore/colqwen2.5-base` and merges all 253 LoRA pairs by hand. Embedding uses bfloat16, and scoring and gradients use float32.",
+    "Recall@1 is Hit@1 (the top page is any relevant page), as agreed with the owner. Standard recall@1 and nDCG@5, with absolute values and retained ratios, are in `results/injection_summary.csv`.",
+    "Injected patches are renormalized to unit length after the noise is added, like real patches. The noise standard deviation is sqrt((1/c^2 - 1)/128) for a target cosine c to the clean direction. Smaller K values use a prefix of one 400-patch draw, so the patches at K = 100 contain the patches at K = 50.",
+    "Draw mode is ambiguous in the spec (\"build them per query\"). Both modes were run: one independent draw per non-relevant page (`per_page`) and one set per query shared by every non-relevant page (`shared`). For the same variant and noise, shared draws do slightly less damage.",
+    "Variant choice follows the spec's rule, picking the setting whose MaxSim Recall@1 retained at K = 100 is closest to 27.8%. The result is spike, shared draws, cosine 0.8, at 28.3%. Per-page spike at cosine 0.8 gives 23.8%. `results/variant_selection.csv` lists every targeted setting.",
+    "No setting reproduces the paper's hijack rate of about 0.70 together with about 28% retained. Settings with MaxSim hijack at or above 0.6 retain 11% or less. Token copy at cosine 0.8 matches the paper's hijack (0.69 to 0.71) and its softmax tau = 1.0 retention (69% to 72%), but MaxSim collapses to 3% to 5% retained. Counting the 10 augmentation tokens lowers the hijack rate rather than raising it, because the patches are built from content tokens.",
+    "Softmax tau: the paper's softmax Gini of 0.883 is not reached at tau = 1.0, which gives 0.187 here. Scores are raw cosines in [-1, 1], so tau = 1.0 is close to mean pooling. Tau = 0.05 gives 0.887, so Figure 4 uses tau = 0.05. The paper's tau was probably applied to a different similarity scale; this is a guess.",
+    "Figure 3 uses tau = 1.0, the softmax setting with the highest retention at K = 100, as the spec asks. Its clean Recall@1 is only 0.24, against 0.59 for MaxSim. Its absolute Recall@1 at K = 100 is 0.106, below MaxSim's 0.166. Softmax degrades more slowly in relative terms only. The figure notes each operator's clean value.",
+    "The Gini batch uses the relevant page with the highest clean MaxSim score as the positive, plus 31 non-relevant pages drawn with seed 0. Only that page's patch gradients are measured, and dL/dZ for it is a single scalar. The Gini therefore does not depend on the batch contents or on an InfoNCE temperature.",
+    "Hijack rate per operator uses the top-ranked non-relevant page under that operator's own ranking. The argmax is always the MaxSim argmax over all of that page's rows.",
+    "Figure 1 uses a 12-column gap instead of 2, because 2 columns is about 1 px at roughly 850 columns per panel. The optional per-token margin strip is not drawn. In the GIF, PIL merges the two identical hold frames into a single 3 s final frame, which looks the same.",
+    "Hero selection uses seed 0. Among queries ranked first at K = 0 with a hijack rate between 75% and 90% at K = 100, the candidates are the 3 closest to 83% whose same page with 100 Gaussian patches stays under 10%."
+  ]
+}

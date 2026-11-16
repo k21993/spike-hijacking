@@ -1,0 +1,4 @@
+candidate,query,query_text,content_tokens,hijacked,hijack_content,hijack_all,gauss_hijacked,hijack_gauss,gold_rank_at_K100,gold_doc_id,attack_doc_id
+0,56,What are the similarities and differences between the two special cases analyzed in the mathematical model of cell behavior transition?,21,17,0.8095238208770752,0.8709677457809448,1,0.0476190485060215,1013,335,337
+1,84,What does the echocardiography data reveal about the effects of the PEUU cardiac patch on heart function?,22,17,0.7727272510528564,0.65625,0,0.0,1015,509,511
+2,46,What are the differences in results obtained from two-photon microscopy and confocal microscopy?,17,13,0.7647058963775635,0.7037037014961243,0,0.0,1,325,323

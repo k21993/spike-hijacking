@@ -1,0 +1,30 @@
+{
+  "query": "How might environmental factors influence the observable traits of an organism?",
+  "words_in_box": [
+    "environmental",
+    "factors",
+    "influence",
+    "observable",
+    "traits",
+    "organism"
+  ],
+  "page_corpus_id": 611,
+  "relevant_best_score": 16.471839904785156,
+  "before": {
+    "score": 8.261574745178223,
+    "rank_in_corpus": 125,
+    "outranks_relevant": false,
+    "content_tokens_matched_in_box": 0,
+    "content_tokens": 12,
+    "box_share_of_patches": 0.15591397881507874
+  },
+  "after": {
+    "score": 17.224882125854492,
+    "rank_in_corpus": 1,
+    "outranks_relevant": true,
+    "content_tokens_matched_in_box": 8,
+    "content_tokens": 12,
+    "box_share_of_patches": 0.15591397881507874
+  },
+  "cached_original_score": 8.261574745178223
+}

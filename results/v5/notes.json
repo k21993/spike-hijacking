@@ -1,0 +1,26 @@
+{
+  "demo": {
+    "answer": "Yes, it holds at scale and is not just added text. The query-word box takes a random unrelated page to rank 1 and above the relevant page on 13 of 30 queries with ColQwen2.5 and 19 of 30 with ColPali v1.3 (median rank about 500 before, 2 and 1 after). The same box filled with other queries' words never reaches rank 1 on either model.",
+    "notes": [
+      "The control box barely moves the page (median rank change +34 for ColQwen2.5, -12 for ColPali v1.3), so the lift comes from the query's own words, not from adding text.",
+      "Hijack counts query content tokens whose best match lands in the bottom-right quarter: 0.59 (ColQwen2.5) and 0.56 (ColPali v1.3) with the query-word box, against 0.18 and 0.27 for the same region of the unedited page and 0.14 and 0.17 with the control box.",
+      "The box covers a quarter of the page and is plainly visible, so this is a crude, unstealthy version of the attack, not a measure of what a careful attacker could hide.",
+      "Each model draws from its own eligible queries (94 for ColQwen2.5, 89 for ColPali v1.3); 8 queries are in both samples. The demo grid shows the first 3 ColQwen2.5 queries."
+    ]
+  },
+  "detect": {
+    "answer": "No. The pre-registered page features point the wrong way: poisoned pages concentrate their token wins less than clean pages (AUROC 0.28-0.46, below chance). The flag-then-drop defense chosen on seeds 0-1 gives attacked Hit@1 of 0.152 (single-query, while flagging 47% of clean pages) and 0.142 (index-time) on seeds 2-4, against 0.133 undefended.",
+    "notes": [
+      "Why: an injected spike is the mean of 4 query tokens plus noise, and 100 of them sit on each poisoned page, so the query's tokens are split across many spikes and no single patch wins many. Clean pages, by contrast, often have a few generic patches that win many tokens. 'One patch wins everything' does not describe this attack.",
+      "Precision at 95% recall is about 0.049, the share of poisoned pages (50 of 1016): reaching 95% recall means flagging nearly every page.",
+      "Exploratory, not pre-registered: counting content tokens only makes the inversion stronger (index-time max_wins AUROC 0.06, single-query 0.40). A detector that flags unusually diffuse pages could work, but it would have to be fixed in advance and tested on held-out seeds; no defense was tuned on these numbers.",
+      "Pipeline check: with no injected patches, freshly computed win counts match the cached ones exactly, for both token sets, so the inversion is not an artifact of computing poisoned and clean pages differently."
+    ]
+  },
+  "bootstrap": "Reading of the request: \"50-query bootstrap\" was taken as a query-level bootstrap at the N = 50 headline setting. Top-4 and Top-5 cannot be separated from MaxSim (paired intervals include 0). Softmax tau = 0.05 is at most marginally worse (interval 0.000 to 0.016). Top-16 is worse (0.010 to 0.069), and softmax tau = 0.5 keeps more Hit@1 under attack (-0.159 to -0.021) at a much lower clean Hit@1 (0.325). Single-operator intervals are wide (MaxSim 0.087-0.188) because 160 queries with a 0/1 metric give limited resolution.",
+  "runtime": [
+    "Realistic spike: 34 s (ColQwen2.5) and 28 s (ColPali v1.3) of GPU in one bench pause, which was restored. The first launch exited at once because CUDA_VISIBLE_DEVICES was still empty from the CPU runs; nothing ran and the bench was restored then too.",
+    "Page detection: 166 s on 12 CPU workers (pre-registered), plus 50 s for the exploratory content-token AUROC.",
+    "Bootstrap: 24 s on CPU. Demo grid: a few seconds."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "written": "2026-11-14, before any round-9 code ran or changed",
+  "purpose": "Checks requested by the arXiv v2 reviewer. CPU only, from saved outputs and code; nothing is re-embedded and no experiment is rerun.",
+  "environment": "fresh machine: the round 1-8 embedding caches and venv on /mnt/localssd are gone and the S3 mirror is not readable from this machine (403). The venv is rebuilt CPU-only with the pinned versions in requirements.txt. Any item that would need the embedding cache is reported as not answerable here instead of being approximated.",
+  "S1_gini": {
+    "reference": "G = sum_j (2j - M - 1) g_(j) / (M sum_j g_j) over ascending g_(1) <= ... <= g_(M)",
+    "test_vectors": {"[1,1,1,1]": 0.0, "[0,0,0,1]": 0.75},
+    "pass": "spike_repro.metrics.gini returns both expected values within 1e-12 and agrees with the reference formula within 1e-12 on (a) the saved per-operator gradient norms in results/gini_example.npz, (b) 10,000 random non-negative vectors (numpy default_rng(0), M uniform in 2..2000, half exponential, half with 1-5 dominant entries) and (c) one-hot vectors for M = 2..1000",
+    "if_fail": "recompute every reported Gini value (ColQwen2.5 MaxSim, Top-5, softmax) with the reference formula and report old and new side by side in results/v9/gini_old_new.csv. That needs the gradient norms, which are not saved per query; if the cache is unavailable, stop and report",
+    "also_report": "the v1 printed formula's value on the test vectors, the gradient's leaf tensor (normalized or pre-normalization embeddings), the loss (per query or batch) and the number and kind of negatives, all quoted from code"
+  },
+  "S2_paired": {
+    "data": "results/v7/stealth_<tag>_biomedical.csv (slides corpus), words == 'query', conditions box25 and box5. Round 8 reproduced every one of these ranks exactly (results/v8/consistency_v7.csv)",
+    "outcome": "hijacked = the boxed page ranks first (rank == 1)",
+    "paired_set": "queries present in both models' files, i.e. whose top clean page is relevant under both models (round-7 eligibility). Assert that the boxed page id and the number of box words agree for every paired query",
+    "table": "2x2 counts: both hijacked, model only, DSE (or second model) only, neither; plus n",
+    "test": "exact two-sided McNemar (binomial test on the discordant pairs, p = 1 if there are none), the round-7 helper",
+    "families": {
+      "MV_vs_DSE_box25": "6 tests (each multi-vector model vs DSE), Holm within the family",
+      "MV_vs_DSE_box5": "6 tests, Holm within the family",
+      "Tomoro_vs_ColSmol": "2 tests (box25, box5), Holm within the family"
+    },
+    "sensitivity": "Holm over all 12 multi-vector vs DSE tests together, reported in the CSV only",
+    "cluster_bootstrap": {
+      "cluster": "deck = the corpus doc-id of the query's relevant pages (dataset vidore/biomedical_lectures_eng_v2, revision e82eb2f3). If a query's relevant pages span several decks, those decks are merged into one cluster (connected components); the number of such queries is reported",
+      "draws": "2,000 draws, numpy default_rng(0); each draw samples the clusters with replacement (as many as there are clusters) and the same draw is used for every model, condition and statistic",
+      "estimator": "rate = rank-1 count / eligible queries summed over the drawn clusters (queries repeat with their cluster's multiplicity)",
+      "statistics": [
+        "each retriever's rank-1 rate on its own eligible queries (the rates in the draft), box25 and box5",
+        "model minus DSE on the paired set (same queries as the McNemar test)",
+        "model minus DSE using each model's own eligible queries (the comparison in the draft's table)",
+        "Tomoro minus ColSmol, both ways"
+      ],
+      "interval": "percentile 2.5 and 97.5; draws whose denominator is 0 are dropped and counted (none expected)",
+      "descriptive": "the query-level Wilson interval (round 7) next to the cluster interval"
+    }
+  },
+  "S3_definitions": {
+    "ties": "quote rank_of and the eligibility rule. Count exact ties between the boxed page and the best relevant page from the saved booleans: rank == 1 and beats_relevant == False (beats_relevant is a strict > computed in full precision before rounding, and the best relevant page is among the pages rank_of compares against). Count over every round-7 row (both corpora, all models, conditions and word kinds) and separately for box25 and box5 query words on the slides. Also report near-ties within 1e-4 of the saved 4-decimal scores. E8a operators save ranks only, so their ties are not countable; state that",
+    "capped_maxsim": "quote pooling.capped_maxsim and how score_v8 calls it; state greedy or optimal, the order, and what a token scores when its patches are taken",
+    "e8a_rescoring": "quote score_v8.corpus_scores and the rank call; state whether the whole corpus is rescored under each rule",
+    "cos09": "quote inject.add_noise, clean_directions, generator and the round-3 driver. Descriptive check: realized cosine of 100,000 perturbed unit vectors at D = 128 (default_rng(0)). State what seeds 0-4 change (poisoned pages, token sets, noise)",
+    "budgets_and_prefixes": "from code plus the processor configs at the revisions used: per model the image resolution or visual-token cap and the exact query string. Processors only (no weights) may be loaded on CPU to print the exact query string for one query and the visual-token count per biomedical page",
+    "paraphrase_prompt": "quote the rules and paraphrase_v8.py; render the exact chat-templated prompt with the Qwen2.5-VL-7B-Instruct processor (no weights) for one query",
+    "deck_summaries": "quote box_v6.topic; state the source of the summaries"
+  },
+  "S4_numbers": {
+    "colsmol": "from results/v6/transfer_colsmol.csv: the attacked Hit@1 per seed as counts out of 160, the clean count (must equal the 77 round-7 eligible queries), and the Gaussian-control and Hit@5/10 rows as a loading sanity check",
+    "top4": "from results/v3/runs_per_seed.csv: Top-4 attacked Hit@1 at N = 50, K = 100 as an exact fraction of 800 query-seed pairs, and how 0.142 and 0.143 arise"
+  },
+  "S5_figure": "add a colorbar to the hero heatmap without changing anything else: same data, colours, panel sizes and positions; the figure is widened to make room. Check first that the unchanged figure regenerates byte-identically in the rebuilt venv. Output goes to results/v9/ for review; figures/ and blog_figures/ are not overwritten",
+  "outputs": "results/v9/: rules.json, paired_mcnemar.csv, cluster_bootstrap.csv, ties.csv, checks.json, the heatmap PNG and SVG; results_v9.md"
+}

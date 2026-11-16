@@ -1,0 +1,5 @@
+model,condition,words,rank1,beats,median_rank,median_before,hijack,hijack_before,eligible,sampled
+tomoro,box25,query,0.9667,0.9667,1.0000,478.0000,0.6750,0.1692,104,30
+tomoro,box25,control,0.0000,0.0000,424.5000,478.0000,0.1978,0.1692,104,30
+tomoro,box5,query,0.6333,0.6333,1.0000,478.0000,0.5354,0.0420,104,30
+tomoro,box5,control,0.0000,0.0000,470.5000,478.0000,0.1344,0.0420,104,30

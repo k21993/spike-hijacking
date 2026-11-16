@@ -1,0 +1,5 @@
+model,corpus,op,hit1,queries
+colqwen2,biomedical,maxsim,0.6,160
+colqwen2,biomedical,top4,0.575,160
+colqwen2,biomedical,softmax0.05,0.575,160
+colqwen2,biomedical,capped1,0.575,160

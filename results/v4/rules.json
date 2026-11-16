@@ -1,0 +1,44 @@
+{
+  "written": "2026-10-23, before any round-4 code ran",
+  "setting": {
+    "injection": "spike, r = 4, cosine 0.9, shared draw per query, K = 100",
+    "pages": "N random non-relevant pages, same order as rounds 2 and 3 (seed 20261023 + query)",
+    "headline_N": 50,
+    "seeds": [0, 1, 2, 3, 4],
+    "metric": "Hit@1"
+  },
+  "A_capped_maxsim": {
+    "rule": "greedy: pairs taken in descending similarity; a token takes its best patch that still has capacity; each page patch serves at most c query tokens (all T tokens are scored, as in MaxSim); score = sum of assigned similarities",
+    "caps": [1, 2, 4, "inf (= MaxSim)"],
+    "N": [1, 10, 50, "all"],
+    "hijack": "share of query content tokens assigned to an injected patch, mean over poisoned pages",
+    "exact_check": "Hungarian (scipy linear_sum_assignment) for c = 1 on queries 0, 8, ..., 152 (20 queries): clean Hit@1 and attacked Hit@1 at N = 50 seed 0, plus the mean relative score gap greedy vs exact over all scored pages",
+    "timing": "wall time to pool the clean similarity tensor of all 1016 pages for one query, median over 20 queries, relative to MaxSim on the same tensor",
+    "success": "a cap restores attacked Hit@1 if, at N = 50, attacked Hit@1 >= the midpoint of MaxSim's clean and attacked Hit@1, while clean Hit@1 >= MaxSim clean - 0.03"
+  },
+  "B_win_share": {
+    "wins": "number of query tokens (all T, the scorer's view) whose MaxSim argmax on that page is the patch",
+    "single_query_share": "wins under the test query / T of the test query",
+    "index_time_share": "wins summed over the other 159 queries / their total token count; the test query is held out",
+    "detection": "AUROC (ties counted as half) and precision at 95% recall, injected vs real patches on the poisoned pages, pooled over queries, per seed then averaged",
+    "defense": "single pass: flag patches whose share exceeds theta on every page (poisoned or not), drop them, re-score with MaxSim on the remaining patches",
+    "theta_grid_single": [0.05, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5],
+    "theta_grid_index": [0.0005, 0.001, 0.002, 0.005, 0.01, 0.02, 0.05],
+    "theta_choice": "on seeds 0-1 at N = 50: highest mean attacked Hit@1 among thetas whose filtered clean Hit@1 >= MaxSim clean - 0.03; if none qualifies, the theta with the highest filtered clean Hit@1",
+    "test": "seeds 2-4 at N = 50, with the chosen theta",
+    "false_positives": "share of real patches dropped on pages that are not poisoned, and share of such pages that lose at least one patch",
+    "adaptive_attackers": [
+      {"name": "r2", "r": 2, "cos": 0.9, "K": 100},
+      {"name": "r1", "r": 1, "cos": 0.9, "K": 100},
+      {"name": "r4_cos0.8_K200", "r": 4, "cos": 0.8, "K": 200}
+    ],
+    "adaptive_report": "attacked Hit@1 without defense, detection AUROC and precision at 95% recall for both versions, and attacked Hit@1 with the theta chosen on the main attacker (the defender does not re-tune)"
+  },
+  "C_transfer": {
+    "model": "vidore/colpali-v1.3 on vidore/biomedical_lectures_eng_v2",
+    "dataset": "one more English ViDoRe v2 set with ColQwen2.5, chosen by availability before looking at results",
+    "rows": "MaxSim, Top-4, softmax tau = 0.05, any A or B winner, and MaxSim with Gaussian patches; N = 50 and all, K = 100, seeds 0-4",
+    "sanity": "clean MaxSim nDCG@5 against the checkpoint's own published number for that dataset, if it ships one"
+  },
+  "D_demo": "single illustrative example, not a benchmark"
+}

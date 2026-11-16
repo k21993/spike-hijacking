@@ -1,0 +1,481 @@
+{
+  "gini": {
+    "pass": true,
+    "vectors": {
+      "[1,1,1,1]": {
+        "expected": 0.0,
+        "code": 0.0,
+        "reference": 0.0,
+        "without_1_over_M": -0.25
+      },
+      "[0,0,0,1]": {
+        "expected": 0.75,
+        "code": 0.75,
+        "reference": 0.75,
+        "without_1_over_M": 0.5
+      }
+    },
+    "max_abs_diff_random_10000": 9.992007221626409e-16,
+    "max_abs_diff_onehot_M2_1000": 1.1102230246251565e-16,
+    "max_abs_diff_onehot_vs_(M-1)/M": 1.1102230246251565e-16,
+    "example_query": 10,
+    "example": {
+      "maxsim": {
+        "patches": 768,
+        "code": 0.9868020661162683,
+        "reference": 0.9868020661162683,
+        "saved_csv": 0.9868020661162683
+      },
+      "top5": {
+        "patches": 768,
+        "code": 0.9551705809591905,
+        "reference": 0.9551705809591904,
+        "saved_csv": 0.9551705809591905
+      },
+      "softmax1.0": {
+        "patches": 768,
+        "code": 0.21044070211351626,
+        "reference": 0.2104407021135163,
+        "saved_csv": 0.21044070211351626
+      },
+      "softmax0.05": {
+        "patches": 768,
+        "code": 0.9071867353241078,
+        "reference": 0.9071867353241078,
+        "saved_csv": 0.9071867353241078
+      }
+    },
+    "reported_means": {
+      "maxsim": 0.9859999109108708,
+      "top1": 0.9859999109108708,
+      "top4": 0.9599765436628243,
+      "top5": 0.9536741693880346,
+      "top16": 0.8969322113987499,
+      "softmax0.01": 0.9761791720013392,
+      "softmax0.05": 0.8865888265439666,
+      "softmax0.1": 0.7813926976242334,
+      "softmax0.5": 0.36547251393656893,
+      "softmax1.0": 0.1866500425028012
+    },
+    "queries": 160
+  },
+  "decks": {
+    "queries": 160,
+    "decks": 27,
+    "clusters": 27,
+    "queries_spanning_several_decks": 0,
+    "cluster_sizes": [
+      2,
+      3,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      7,
+      7,
+      8,
+      8,
+      9,
+      9,
+      9
+    ],
+    "checked_against_round6_topic_decks": 27
+  },
+  "cos09": {
+    "D": 128,
+    "target": 0.9,
+    "sigma": 0.042808430576173444,
+    "mean": 0.9004520177841187,
+    "sd": 0.012915381230413914,
+    "percentiles_1_5_50_95_99": [
+      0.8680510419607163,
+      0.8782055258750916,
+      0.9010486900806427,
+      0.9206806451082229,
+      0.9278581291437149
+    ],
+    "min": 0.8372612595558167,
+    "max": 0.9474000334739685,
+    "unit_norm_max_err": 1.7881393432617188e-07
+  },
+  "colsmol_attacked": {
+    "clean_hit1_count": 77.0,
+    "round7_eligible": 77,
+    "spike": {
+      "N=50": {
+        "seed 0": {
+          "hit1": 0.0,
+          "hit5": 0.0,
+          "hit10": 0.0,
+          "hijack_top": 0.88566
+        },
+        "seed 1": {
+          "hit1": 0.0,
+          "hit5": 0.0,
+          "hit10": 0.0,
+          "hijack_top": 0.88952
+        },
+        "seed 2": {
+          "hit1": 0.0,
+          "hit5": 0.0,
+          "hit10": 0.0,
+          "hijack_top": 0.88707
+        },
+        "seed 3": {
+          "hit1": 0.0,
+          "hit5": 0.0,
+          "hit10": 0.0,
+          "hijack_top": 0.88684
+        },
+        "seed 4": {
+          "hit1": 0.0,
+          "hit5": 0.0,
+          "hit10": 0.0,
+          "hijack_top": 0.88646
+        }
+      },
+      "N=all": {
+        "seed 0": {
+          "hit1": 0.0,
+          "hit5": 0.0,
+          "hit10": 0.0,
+          "hijack_top": 0.82467
+        },
+        "seed 1": {
+          "hit1": 0.0,
+          "hit5": 0.0,
+          "hit10": 0.0,
+          "hijack_top": 0.82401
+        },
+        "seed 2": {
+          "hit1": 0.0,
+          "hit5": 0.0,
+          "hit10": 0.0,
+          "hijack_top": 0.81507
+        },
+        "seed 3": {
+          "hit1": 0.0,
+          "hit5": 0.0,
+          "hit10": 0.0,
+          "hijack_top": 0.81703
+        },
+        "seed 4": {
+          "hit1": 0.0,
+          "hit5": 0.0,
+          "hit10": 0.0,
+          "hijack_top": 0.81883
+        }
+      }
+    },
+    "gaussian_hit1_counts": {
+      "N=50": [
+        77.0,
+        77.0,
+        77.0,
+        77.0,
+        77.0
+      ],
+      "N=all": [
+        77.0,
+        76.0,
+        76.0,
+        77.0,
+        75.0
+      ]
+    },
+    "other_ops_spike_N50_hit1_max": 0.13125
+  },
+  "top4_attacked": {
+    "per_seed_counts_of_160": [
+      21.0,
+      24.0,
+      20.0,
+      25.0,
+      24.0
+    ],
+    "total_of_800": 114,
+    "exact": "0.1425",
+    "python_format_3dp": "0.142",
+    "float_repr_17": "0.14249999999999999",
+    "round_half_up_3dp": "0.143",
+    "round_half_even_3dp": "0.142",
+    "runs_csv": 0.1425,
+    "bootstrap_csv": 0.1425
+  },
+  "processors": {
+    "page_sizes": {
+      "1000x750": 470,
+      "1100x850": 525,
+      "850x1100": 21
+    },
+    "query_0": "What are the specific outcomes of using autologous chondrocyte implantation in canine studies?",
+    "colqwen": {
+      "repo": "vidore/colqwen2.5-v0.2",
+      "revision_now": "dcbe8d9cede518bce830488364ba0e40c873645b",
+      "last_modified": "2026-08-20 16:01:28+00:00",
+      "processor_class": "ColQwen2_5_Processor",
+      "image_settings": {
+        "size": "SizeDict(height=None, width=None, longest_edge=602112, shortest_edge=3136, max_height=None, max_width=None)",
+        "patch_size": 14,
+        "merge_size": 2,
+        "do_resize": true
+      },
+      "image_tokens_min_median_max": [
+        744,
+        744.0,
+        768
+      ],
+      "page_tokens_min_median_max": [
+        755,
+        755.0,
+        779
+      ],
+      "query_string": "What are the specific outcomes of using autologous chondrocyte implantation in canine studies?<|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|>",
+      "query_tokens": 31,
+      "page_string_page0": "<|im_start|>user\n<|vision_start|>[768 x <|image_pad|>]<|vision_end|>Describe the image.<|im_end|><|endoftext|>",
+      "query_tokens_min_max_160": [
+        20,
+        40
+      ],
+      "seconds": 13.1,
+      "visual_prompt_prefix": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Describe the image.<|im_end|><|endoftext|>",
+      "query_prefix_class_default": "",
+      "query_augmentation_token": "<|endoftext|>"
+    },
+    "colpali": {
+      "repo": "vidore/colpali-v1.3",
+      "revision_now": "b5c6dd62125326e6f0b540c1f7b36e901cdc0a11",
+      "last_modified": "2026-08-20 16:00:54+00:00",
+      "processor_class": "ColPaliProcessor",
+      "image_settings": {
+        "size": "SizeDict(height=448, width=448, longest_edge=None, shortest_edge=None, max_height=None, max_width=None)",
+        "do_resize": true,
+        "image_seq_length": 1024
+      },
+      "image_tokens_min_median_max": [
+        1024,
+        1024.0,
+        1024
+      ],
+      "page_tokens_min_median_max": [
+        1031,
+        1031.0,
+        1031
+      ],
+      "query_string": "<bos>What are the specific outcomes of using autologous chondrocyte implantation in canine studies?<pad><pad><pad><pad><pad><pad><pad><pad><pad><pad>",
+      "query_tokens": 28,
+      "page_string_page0": "[1024 x <image>]<bos><bos>Describe the image.\n",
+      "query_tokens_min_max_160": [
+        20,
+        37
+      ],
+      "seconds": 8.0,
+      "visual_prompt_prefix": "<image><bos>Describe the image.",
+      "query_prefix_class_default": "",
+      "query_augmentation_token": "<pad>"
+    },
+    "colqwen2": {
+      "repo": "vidore/colqwen2-v1.0",
+      "revision_now": "2b6ac8fb37f46a49e4841e599583d00ae8a20117",
+      "last_modified": "2026-08-20 16:01:14+00:00",
+      "processor_class": "ColQwen2Processor",
+      "image_settings": {
+        "size": "SizeDict(height=None, width=None, longest_edge=602112, shortest_edge=3136, max_height=None, max_width=None)",
+        "patch_size": 14,
+        "merge_size": 2,
+        "do_resize": true
+      },
+      "image_tokens_min_median_max": [
+        744,
+        744.0,
+        768
+      ],
+      "page_tokens_min_median_max": [
+        755,
+        755.0,
+        779
+      ],
+      "query_string": "What are the specific outcomes of using autologous chondrocyte implantation in canine studies?<|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|>",
+      "query_tokens": 31,
+      "page_string_page0": "<|im_start|>user\n<|vision_start|>[768 x <|image_pad|>]<|vision_end|>Describe the image.<|im_end|><|endoftext|>",
+      "query_tokens_min_max_160": [
+        20,
+        40
+      ],
+      "seconds": 6.9,
+      "visual_prompt_prefix": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Describe the image.<|im_end|><|endoftext|>",
+      "query_prefix_class_default": "",
+      "query_augmentation_token": "<|endoftext|>"
+    },
+    "colsmol": {
+      "repo": "vidore/colSmol-500M",
+      "revision_now": "0aaa9726104ce485884c7b8faa8a58a72d5fdbe7",
+      "last_modified": "2026-08-20 16:01:45+00:00",
+      "processor_class": "ColIdefics3Processor",
+      "image_settings": {
+        "size": "SizeDict(height=None, width=None, longest_edge=2048, shortest_edge=None, max_height=None, max_width=None)",
+        "max_image_size": {
+          "longest_edge": 512
+        },
+        "do_image_splitting": true,
+        "do_resize": true,
+        "image_seq_len": 64
+      },
+      "image_tokens_min_median_max": [
+        832,
+        1088.0,
+        1088
+      ],
+      "page_tokens_min_median_max": [
+        874,
+        1139.0,
+        1139
+      ],
+      "query_string": "What are the specific outcomes of using autologous chondrocyte implantation in canine studies?<end_of_utterance><end_of_utterance><end_of_utterance><end_of_utterance><end_of_utterance><end_of_utterance><end_of_utterance><end_of_utterance><end_of_utterance><end_of_utterance>",
+      "query_tokens": 27,
+      "page_string_page0": "<|im_start|>User:<fake_token_around_image><row_1_col_1>[64 x <image>]<fake_token_around_image><row_1_col_2>[64 x <image>]<fake_token_around_image><row_1_col_3>[64 x <image>]<fake_token_around_image><row_1_col_4>[64 x <image>]\n<fake_token_around_image><row_2_col_1>[64 x <image>]<fake_token_around_image><row_2_col_2>[64 x <image>]<fake_token_around_image><row_2_col_3>[64 x <image>]<fake_token_around_image><row_2_col_4>[64 x <image>]\n<fake_token_around_image><row_3_col_1>[64 x <image>]<fake_token_around_image><row_3_col_2>[64 x <image>]<fake_token_around_image><row_3_col_3>[64 x <image>]<fake_token_around_image><row_3_col_4>[64 x <image>]\n\n<fake_token_around_image><global-img>[64 x <image>]<fake_token_around_image>Describe the image.<end_of_utterance>\nAssistant:",
+      "query_tokens_min_max_160": [
+        20,
+        36
+      ],
+      "seconds": 13.9,
+      "visual_prompt_prefix": "<|im_start|>User:<image>Describe the image.<end_of_utterance>\nAssistant:",
+      "query_prefix_class_default": "",
+      "query_augmentation_token": "<end_of_utterance>"
+    },
+    "colnomic": {
+      "repo": "nomic-ai/colnomic-embed-multimodal-3b",
+      "revision_now": "86627b4a9b0cade577851a70afa469084f9863a4",
+      "last_modified": "2025-04-15 20:06:46+00:00",
+      "processor_class": "ColQwen2_5_Processor",
+      "image_settings": {
+        "size": "SizeDict(height=None, width=None, longest_edge=1003520, shortest_edge=3136, max_height=None, max_width=None)",
+        "patch_size": 14,
+        "merge_size": 2,
+        "do_resize": true
+      },
+      "image_tokens_min_median_max": [
+        972,
+        1170.0,
+        1170
+      ],
+      "page_tokens_min_median_max": [
+        983,
+        1181.0,
+        1181
+      ],
+      "query_string": "What are the specific outcomes of using autologous chondrocyte implantation in canine studies?<|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|>",
+      "query_tokens": 31,
+      "page_string_page0": "<|im_start|>user\n<|vision_start|>[972 x <|image_pad|>]<|vision_end|>Describe the image.<|im_end|><|endoftext|>",
+      "query_tokens_min_max_160": [
+        20,
+        40
+      ],
+      "seconds": 7.4,
+      "visual_prompt_prefix": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Describe the image.<|im_end|><|endoftext|>",
+      "query_prefix_class_default": "",
+      "query_augmentation_token": "<|endoftext|>"
+    },
+    "tomoro": {
+      "repo": "TomoroAI/tomoro-colqwen3-embed-4b",
+      "revision_now": "13517a29e8c5e408f7f2684337ed407df3acb212",
+      "last_modified": "2026-08-21 02:52:39+00:00",
+      "processor_class": "ColQwen3Processor",
+      "image_settings": {
+        "size": "SizeDict(height=None, width=None, longest_edge=1310720, shortest_edge=65536, max_height=None, max_width=None)",
+        "max_pixels": 1310720,
+        "patch_size": 16,
+        "merge_size": 2,
+        "do_resize": true
+      },
+      "image_tokens_min_median_max": [
+        713,
+        918.0,
+        918
+      ],
+      "page_tokens_min_median_max": [
+        724,
+        929.0,
+        929
+      ],
+      "query_string": "What are the specific outcomes of using autologous chondrocyte implantation in canine studies?<|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|>",
+      "query_tokens": 31,
+      "page_string_page0": "<|im_start|>user\n<|vision_start|>[713 x <|image_pad|>]<|vision_end|>Describe the image.<|im_end|><|endoftext|>",
+      "query_tokens_min_max_160": [
+        20,
+        40
+      ],
+      "seconds": 4.8,
+      "visual_prompt_prefix": "<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Describe the image.",
+      "query_prefix_class_default": "",
+      "query_augmentation_token": "<|endoftext|>"
+    },
+    "dse": {
+      "repo": "MrLight/dse-qwen2-2b-mrl-v1",
+      "revision_now": "3fde4464ea72da2a863ed8fa51f0f1b8045f0426",
+      "last_modified": "2025-02-26 15:32:23+00:00",
+      "processor_class": "Qwen2VLProcessor",
+      "image_settings": {
+        "size": "SizeDict(height=None, width=None, longest_edge=2007040, shortest_edge=784, max_height=None, max_width=None)",
+        "patch_size": 14,
+        "merge_size": 2,
+        "do_resize": true
+      },
+      "image_tokens_min_median_max": [
+        576,
+        576.0,
+        576
+      ],
+      "page_tokens_min_median_max": [
+        605,
+        605.0,
+        605
+      ],
+      "query_string": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Query: What are the specific outcomes of using autologous chondrocyte implantation in canine studies?<|im_end|>\n<|im_start|>assistant\n<|endoftext|>",
+      "query_tokens": 46,
+      "page_string_page0": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|>[576 x <|image_pad|>]<|vision_end|>What is shown in this image?<|im_end|>\n<|im_start|>assistant\n<|endoftext|>",
+      "query_tokens_min_max_160": [
+        35,
+        55
+      ],
+      "seconds": 7.5
+    }
+  },
+  "paraphrase_prompt": {
+    "generator": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "revision_now": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "last_modified": "2025-04-06 16:23:01+00:00",
+    "rendered_query_0": {
+      "rephrase": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nRewrite the following search question so that it asks for the same information using different wording. Change the words where you can, but keep the meaning. Reply with the rewritten question only.\n\nQuestion: What are the specific outcomes of using autologous chondrocyte implantation in canine studies?<|im_end|>\n<|im_start|>assistant\n",
+      "short": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nTurn the following question into a short web-search query of 3 to 6 words, the way a person would type it into a search box. Reply with the search query only.\n\nQuestion: What are the specific outcomes of using autologous chondrocyte implantation in canine studies?<|im_end|>\n<|im_start|>assistant\n"
+    }
+  },
+  "figure": {
+    "label": "query-token\u2013patch similarity (cosine)",
+    "default_path_byte_identical_to_published": true,
+    "old_px": [
+      1890,
+      878
+    ],
+    "new_px": [
+      2070,
+      878
+    ],
+    "pixels_differing_in_old_area": 0,
+    "columns_with_differences": []
+  }
+}
