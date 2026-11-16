@@ -1,6 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper."
-title: "Spike Hijacking in Late-Interaction Retrieval: reproduction code"
+title: "Spike Hijacking in Late-Interaction Retrieval: code and results"
+repository-code: "https://github.com/k21993/spike-hijacking"
+license: Apache-2.0
 authors:
   - family-names: Suresh
     given-names: Karthik

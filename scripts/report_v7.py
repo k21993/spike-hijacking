@@ -13,12 +13,12 @@ import torch
 from scipy.stats import binomtest, fisher_exact
 
 import spike_repro.embed as embed
-from spike_repro import REPO_DIR, RESULTS_DIR
+from spike_repro import CACHE_ROOT, REPO_DIR, RESULTS_DIR
 from spike_repro.metrics import pad_docs
 from spike_repro.sweep import rank_metrics
 
 OUT = RESULTS_DIR / "v7"
-LOCAL = Path("/mnt/localssd/spike-hijacking-repro")
+LOCAL = CACHE_ROOT
 TAGS = ["colqwen", "colpali", "colqwen2", "colsmol", "colnomic", "tomoro", "dse"]
 NAMES = {"colqwen": "ColQwen2.5", "colpali": "ColPali v1.3", "colqwen2": "ColQwen2 v1.0", "colsmol": "ColSmol 500M",
          "colnomic": "ColNomic 3B", "tomoro": "Tomoro ColQwen3 4B", "dse": "DSE"}
