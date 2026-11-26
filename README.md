@@ -39,6 +39,7 @@ baseline and needs the `cache` folder described below.
 | `scripts/` | one script per experiment, run from the repository root unless its docstring says `cd scripts` |
 | `results/` | saved outputs. `v2` to `v9` are the successive stages of the evaluation. Stages `v4` to `v9` each have a `rules.json` written before they ran, with the conditions, sample sizes and tests fixed in advance. `v2` has `fit_rule.json` for its model selection, and the fixed setting of `v3` is described at the top of `scripts/run_v3.py` |
 | `figures/`, `blog_figures/` | rendered figures |
+| `blog/` | code from the blog post: `hijack_check.py` (pooling operators and a hijack-rate check for any multi-vector embeddings) and the scripts that draw the post's illustrative figures on toy embeddings |
 
 ## Embedding caches
 
