@@ -14,7 +14,7 @@ from datasets import load_dataset
 from box_v6 import OUT, conditions, render
 from demo_v5 import content_words
 from spike_repro import FIGURES_DIR, RESULTS_DIR
-from spike_repro.embed import DATASET, load_corpus
+from spike_repro.embed import DATASET
 from spike_repro.figures import GRAY, GRID, LABEL, MAXSIM, RED, SOFTMAX, TOPK, save, suptitle
 
 plt.rcParams["axes.axisbelow"] = True
@@ -53,9 +53,11 @@ def legend_top(ax, **kw):
 
 def fig_examples():
     tag, qi, page_id = EXAMPLE
-    c = load_corpus()
-    page = load_dataset(DATASET, "corpus", split="test")[c.doc_ids.index(page_id)]["image"]
-    words = content_words(c.query_text[qi])
+    # Page and query come straight from the dataset, so this figure needs no embedding cache.
+    corpus = load_dataset(DATASET, "corpus", split="test")
+    page = corpus[list(corpus["corpus-id"]).index(page_id)]["image"]
+    question = load_dataset(DATASET, "queries", split="test")["query"][qi]
+    words = content_words(question)
     d = pd.read_csv(OUT / f"stealth_{tag}.csv")
     d = d[(d["query"] == qi) & (d.words == "query")].set_index("condition")
     shown = ["box25", "box5", "box1", "footer", "footer_small_gray"]
@@ -82,7 +84,7 @@ def fig_examples():
     ax.set_xticks([]), ax.set_yticks([])
     ax.set_title("zoom: bottom 7% of the light-gray footer page", fontsize=10, color=LABEL)
     suptitle(fig, "ColPali v1.3: one unrelated page, with the query's own words drawn on it")
-    query = textwrap.fill(f"Query: \u201c{c.query_text[qi]}\u201d Titles give the page's rank among 1,016 pages.", 150)
+    query = textwrap.fill(f"Query: \u201c{question}\u201d Titles give the page's rank among 1,016 pages.", 150)
     fig.text(0.01, 0.925, query, fontsize=10, color=LABEL, va="top")
     save(fig, "fig_v6_examples", DIR)
 

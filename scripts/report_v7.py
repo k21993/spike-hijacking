@@ -13,12 +13,12 @@ import torch
 from scipy.stats import binomtest, fisher_exact
 
 import spike_repro.embed as embed
-from spike_repro import REPO_DIR, RESULTS_DIR
+from spike_repro import CACHE_ROOT, REPO_DIR, RESULTS_DIR
 from spike_repro.metrics import pad_docs
 from spike_repro.sweep import rank_metrics
 
 OUT = RESULTS_DIR / "v7"
-LOCAL = Path("/mnt/localssd/spike-hijacking-repro")
+LOCAL = CACHE_ROOT
 TAGS = ["colqwen", "colpali", "colqwen2", "colsmol", "colnomic", "tomoro", "dse"]
 NAMES = {"colqwen": "ColQwen2.5", "colpali": "ColPali v1.3", "colqwen2": "ColQwen2 v1.0", "colsmol": "ColSmol 500M",
          "colnomic": "ColNomic 3B", "tomoro": "Tomoro ColQwen3 4B", "dse": "DSE"}
@@ -135,9 +135,17 @@ def consistency(d):
 
 
 def clean_economics():
+    """Clean Hit@1 and nDCG@5 on economics per retriever, recomputed from the caches under CACHE_ROOT when all of
+    them are present; otherwise the saved results/v7/clean_economics.csv is used."""
+    caches = {tag: LOCAL / ("econ_colqwen" if tag == "dse" else f"econ_{tag}") for tag in TAGS}
+    needed = [caches[t] / ("dse.pt" if t == "dse" else "docs.pt") for t in TAGS]
+    missing = [p for p in needed if not p.exists()]
+    if missing:
+        print(f"{len(missing)} economics cache file(s) missing (e.g. {missing[0]}); using the saved clean_economics.csv")
+        return pd.read_csv(OUT / "clean_economics.csv")
     rows = []
     for tag in TAGS:
-        cache = LOCAL / ("econ_colqwen" if tag == "dse" else f"econ_{tag}")
+        cache = caches[tag]
         embed.CACHE_DIR = cache
         c = embed.load_corpus()
         if tag == "dse":

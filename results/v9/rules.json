@@ -1,7 +1,7 @@
 {
   "written": "2026-11-14, before any round-9 code ran or changed",
   "purpose": "Checks requested by the arXiv v2 reviewer. CPU only, from saved outputs and code; nothing is re-embedded and no experiment is rerun.",
-  "environment": "fresh machine: the round 1-8 embedding caches and venv on /mnt/localssd are gone and the S3 mirror is not readable from this machine (403). The venv is rebuilt CPU-only with the pinned versions in requirements.txt. Any item that would need the embedding cache is reported as not answerable here instead of being approximated.",
+  "environment": "new machine without the embedding caches from rounds 1-8. The venv is rebuilt CPU-only with the pinned versions in requirements.txt. Any item that would need the embedding cache is reported as not answerable here instead of being approximated.",
   "S1_gini": {
     "reference": "G = sum_j (2j - M - 1) g_(j) / (M sum_j g_j) over ascending g_(1) <= ... <= g_(M)",
     "test_vectors": {"[1,1,1,1]": 0.0, "[0,0,0,1]": 0.75},

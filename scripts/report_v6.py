@@ -8,14 +8,14 @@ import json
 import pandas as pd
 import torch
 
-from spike_repro import REPO_DIR, RESULTS_DIR
+from spike_repro import CACHE_ROOT, REPO_DIR, RESULTS_DIR
 
 OUT = RESULTS_DIR / "v6"
 AREA = {"box25": "25%", "box10": "10%", "box5": "5%", "box2": "2%", "box1": "1%", "box5_gray": "5%, light gray",
         "footer": "footer line, 3.8%", "footer_small": "small footer, 1.9%", "footer_small_gray": "small footer, 1.9%, light gray"}
 NAMES = {"colqwen": "ColQwen2.5", "colpali": "ColPali v1.3", "dse": "DSE (single vector)", "colqwen2": "ColQwen2 v1.0",
          "colsmol": "ColSmol 500M", "colnomic": "ColNomic 3B", "tomoro": "Tomoro ColQwen3 4B"}
-BASE = "/mnt/localssd/spike-hijacking-repro"
+BASE = str(CACHE_ROOT)
 
 
 def pct(x):

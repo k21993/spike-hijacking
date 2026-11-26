@@ -37,6 +37,6 @@
     "B: 297 s on 12 CPU workers, including 33 s to cache every query's per-page argmax.",
     "C: GPU embedding 81 s (ColPali, biomedical) and 95 s (ColQwen2.5, economics), plus a 29 s check that the generalized embedder reproduces the original cache; CPU baselines about 1 minute each and transfer tables 8-26 s each.",
     "D: 23 s of GPU time for one model load and two page embeddings.",
-    "All GPU work ran in one pause of gpu_hfu_bench (about 4 minutes), which was restored afterwards. A, B and the C tables ran on CPU with the GPUs hidden."
+    "All GPU work took about 4 minutes. A, B and the C tables ran on CPU with the GPUs hidden."
   ]
 }

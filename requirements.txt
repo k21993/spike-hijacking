@@ -64,7 +64,6 @@ pyparsing==3.3.3
 python-dateutil==3.0.0
 pyyaml==6.0.3
 regex==2026.9.29
-reportlab==5.1.0
 requests==2.34.2
 rich==15.0.0
 safetensors==0.8.0
